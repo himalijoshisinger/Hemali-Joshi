@@ -60,7 +60,7 @@ export default function HomeContent() {
                     <p className="text-base md:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed mb-8 md:mb-10 px-2 md:px-4">
                         Himali Joshi is an <strong>acclaimed vocalist, playback singer, and live performer</strong> from <strong>Vadodara, Gujarat, India</strong>.
                         Known for her soulful voice and captivating stage presence, she has enthralled audiences at <strong>weddings, corporate events, cultural festivals, live concerts, and traditional garba celebrations</strong> worldwide.
-                        Having contributed to album recordings associated with <strong>Yash Raj Audio</strong>, Himali continues to create unforgettable musical experiences for audiences across India and beyond.
+                        Having contributed to album recordings associated with <strong>Yash Raj Audio</strong>, Himali continues to create unforgettable musical experiences for audiences across India and beyond
                     </p>
                     <Link href="/about" className="inline-flex items-center gap-2 text-gold border-b border-gold pb-1 hover:text-white hover:border-white transition-all uppercase tracking-widest text-sm font-bold">
                         Read Full Biography <ArrowRight size={16} />

@@ -1,62 +1,34 @@
-import { MetadataRoute } from 'next'
+import { MetadataRoute } from "next";
+import { SITE_URL } from "@/utils/seo";
+
+const SITEMAP_ROUTES: Array<{
+  path: string;
+  changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"];
+  priority: number;
+}> = [
+  { path: "", changeFrequency: "monthly", priority: 1 },
+  { path: "/about", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/music", changeFrequency: "weekly", priority: 0.9 },
+  { path: "/tours", changeFrequency: "weekly", priority: 0.9 },
+  { path: "/events", changeFrequency: "weekly", priority: 0.8 },
+  { path: "/himalis-buzz", changeFrequency: "weekly", priority: 0.7 },
+  { path: "/gallery", changeFrequency: "monthly", priority: 0.7 },
+  { path: "/gallery/albums", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/gallery/brands", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/gallery/celebrities", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/gallery/concerts", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/gallery/navratri", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/gallery/wedding", changeFrequency: "monthly", priority: 0.6 },
+  { path: "/contact", changeFrequency: "monthly", priority: 0.8 },
+];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-    const baseUrl = 'https://himalijoshi.com'
+  const lastModified = new Date();
 
-    return [
-        {
-            url: baseUrl,
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 1,
-        },
-        {
-            url: `${baseUrl}/about`,
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 0.8,
-        },
-        {
-            url: `${baseUrl}/music`,
-            lastModified: new Date(),
-            changeFrequency: 'weekly',
-            priority: 0.9,
-        },
-        {
-            url: `${baseUrl}/tours`,
-            lastModified: new Date(),
-            changeFrequency: 'weekly',
-            priority: 0.9,
-        },
-        {
-            url: `${baseUrl}/events`,
-            lastModified: new Date(),
-            changeFrequency: 'weekly',
-            priority: 0.8,
-        },
-        {
-            url: `${baseUrl}/awards`,
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 0.7,
-        },
-        {
-            url: `${baseUrl}/himalis-buzz`,
-            lastModified: new Date(),
-            changeFrequency: 'weekly',
-            priority: 0.7,
-        },
-        {
-            url: `${baseUrl}/gallery`,
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 0.6,
-        },
-        {
-            url: `${baseUrl}/contact`,
-            lastModified: new Date(),
-            changeFrequency: 'monthly',
-            priority: 0.5,
-        },
-    ]
+  return SITEMAP_ROUTES.map(({ path, changeFrequency, priority }) => ({
+    url: `${SITE_URL}${path}`,
+    lastModified,
+    changeFrequency,
+    priority,
+  }));
 }

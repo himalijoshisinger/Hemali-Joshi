@@ -3,12 +3,14 @@ import BookingForm from "@/components/BookingForm";
 import Footer from "@/components/Footer";
 import { Mail, Phone, MapPin } from "lucide-react";
 import ThreeDContactCard from "@/components/ThreeDContactCard";
+import { buildPageMetadata } from "@/utils/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
     title: "Book Top Singer in Vadodara | International Booking Singer from India | Event Inquiries",
     description: "Contact Himali Joshi for live shows, weddings, and corporate events. Best professional performer in Vadodara, available for international booking from India.",
+    path: "/contact",
     keywords: ["Book Top Singer in Vadodara", "International Booking Singer from India", "Event Inquiries", "Hire Singer Gujarat", "Professional Performer Vadodara", "Wedding Singer Booking"],
-};
+});
 
 export default function ContactPage() {
     return (

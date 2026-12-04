@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import Footer from "@/components/Footer";
 import Image from "next/image";
 import Link from "next/link";
+import { buildPageMetadata } from "@/utils/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
     title: "Celebrities | Himali Joshi",
     description: "Memorable moments with renowned celebrities and artists.",
-};
+    path: "/gallery/celebrities",
+});
 
 const celebrityImages = [
     "/Celebrites/cel 2.jpeg",

@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import Footer from "@/components/Footer";
 import Image from "next/image";
 import Link from "next/link";
+import { buildPageMetadata } from "@/utils/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
     title: "Live Concerts | Himali Joshi",
     description: "Experience the high energy and magical moments of Himali Joshi's live concerts.",
-};
+    path: "/gallery/concerts",
+});
 
 const concertImages = [
     "/Concert/con 1.jpeg",

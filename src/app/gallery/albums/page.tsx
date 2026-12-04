@@ -2,11 +2,13 @@ import type { Metadata } from "next";
 import Footer from "@/components/Footer";
 import Image from "next/image";
 import Link from "next/link";
+import { buildPageMetadata } from "@/utils/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
     title: "Covers Gallery | Himali Joshi",
     description: "Explore the exclusive covers gallery of Himali Joshi, featuring original music and performances.",
-};
+    path: "/gallery/albums",
+});
 
 const albumImages = [
     { src: "/Own Album/Album 2.jpeg", title: "Live Melody" },

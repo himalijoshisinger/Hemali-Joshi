@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import { buildPageMetadata } from "@/utils/seo";
 import { Award, Music, Star, User, Mic, Heart, Globe, Quote, Trophy, Crown } from "lucide-react";
 import Footer from "@/components/Footer";
 import DynamicPortrait from "@/components/DynamicPortrait";
@@ -9,11 +10,12 @@ import MusicalKeyText from "@/components/MusicalKeyText";
 import ThreeDAwardCard from "@/components/ThreeDAwardCard";
 import ZoomableImage from "@/components/ZoomableImage";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
     title: "About Himali Joshi | Top Music Artist in India & Professional Performer in Vadodara",
     description: "Learn about Himali Joshi, a top music artist in India and professional live performer in Vadodara. Renowned for Bollywood covers, Garba, and devotional singing. Available globally.",
+    path: "/about",
     keywords: ["About Himali Joshi", "Top Music Artist in India", "Professional Performer in Vadodara", "Garba Singer Gujarat", "Playback Singer Vadodara", "Devotional Singer", "Best Singer in Vadodara"],
-};
+});
 
 const STATS = [
     { label: "Own Created Albums", value: 4, suffix: "+" },

@@ -1,12 +1,14 @@
 import type { Metadata } from "next";
 import Gallery from "@/components/Gallery";
 import Footer from "@/components/Footer";
+import { buildPageMetadata } from "@/utils/seo";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = buildPageMetadata({
     title: "Photo & Video Gallery | Professional Live Performer in Vadodara & Music Artist",
     description: "Explore performance photos of Himali Joshi, an elite music artist in India and top Bollywood singer for events, capturing her vibrant live shows.",
+    path: "/gallery",
     keywords: ["Professional Live Performer in Vadodara", "Music Artist in India", "Bollywood Singer for Events", "Live Shows Photos", "Himali Joshi Gallery"],
-};
+});
 
 export default function GalleryPage() {
     return (

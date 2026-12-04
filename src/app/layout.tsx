@@ -5,6 +5,7 @@ import Navbar from "@/components/Navbar";
 import StructuredData from "@/components/StructuredData";
 import ClientGlobalEffects from "@/components/ClientGlobalEffects";
 import SecurityProvider from "@/components/SecurityProvider";
+import { SITE_URL } from "@/utils/seo";
 import "./globals.css";
 
 const playfair = Playfair_Display({
@@ -47,13 +48,7 @@ export const metadata: Metadata = {
     default: "Himali Joshi | Singer | Performer | Musician",
     template: "%s | Himali Joshi"
   },
-  metadataBase: new URL('https://himalijoshi.com'),
-  alternates: {
-    canonical: '/',
-    languages: {
-      'en-IN': '/en-IN',
-    },
-  },
+  metadataBase: new URL(SITE_URL),
   description: "Official website of Himali Joshi, a top music artist and best singer in Vadodara, Gujarat. Renowned for soulful vocals, live performances, Bollywood covers, and vibrant Garba performances. Available for live shows, events, weddings, and international bookings from India.",
   keywords: [
     "Himali Joshi", "Best Singer in Vadodara", "Top Singer in Vadodara", "Top 5 Singer in Gujarat", "Professional Live Performer in Vadodara",
@@ -72,7 +67,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Himali Joshi | Singer | Performer | Musician",
     description: "Official portal of Himali Joshi - Singer, Performer, and Music Creator. Experience the magic of soulful Indian music and book for international events.",
-    url: "https://himalijoshi.com",
+    url: SITE_URL,
     siteName: "Himali Joshi Official",
     images: [
       {

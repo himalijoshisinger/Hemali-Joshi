@@ -14,7 +14,7 @@ export const metadata: Metadata = buildPageMetadata({
     title: "About Himali Joshi | Top Music Artist in India & Professional Performer in Vadodara",
     description: "Learn about Himali Joshi, a top music artist in India and professional live performer in Vadodara. Renowned for Bollywood covers, Garba, and devotional singing. Available globally.",
     path: "/about",
-    keywords: ["About Himali Joshi", "Top Music Artist in India", "Professional Performer in Vadodara", "Garba Singer Gujarat", "Playback Singer Vadodara", "Devotional Singer", "Best Singer in Vadodara"],
+    keywords: ["About Himali Joshi", "Vadodara Singer", "Best Singer in Vadodara", "Top Singer Artist", "Musician Top Singer Artist", "Affordable Singer", "Top Music Artist in India", "Professional Performer in Vadodara", "Garba Singer Gujarat", "Playback Singer Vadodara", "Devotional Singer"],
 });
 
 const STATS = [
@@ -134,7 +134,7 @@ export default function AboutPage() {
                         Recognized as <strong>Hemali</strong> and <strong>Himani</strong>, the <strong>“Dakla Fame Girl”</strong> and <strong>Garba artist</strong>, she embodies a timeless rhythm that resonates with millions.
                     </p>
                     <p>
-                        Despite a flourishing career spanning nine years in various industries—including real estate, pharmaceuticals, and manufacturing—where she excelled as an admin and marketing planner, Himali's unwavering love for music remained her true calling. Today, she is widely recognized as the <strong>best singer in Vadodara</strong> and a highly sought-after <strong>professional live performer</strong> for events locally and internationally.
+                        Despite a flourishing career spanning nine years in various industries—including real estate, pharmaceuticals, and manufacturing—where she excelled as an admin and marketing planner, Himali's unwavering love for music remained her true calling. Today, she is widely recognized as a leading <strong>Vadodara singer</strong>, the <strong>best singer in Vadodara</strong>, and a versatile <strong>musician &amp; top singer artist</strong> offering <strong>affordable singer</strong> packages for weddings, corporate events, and live shows locally and internationally.
                     </p>
                     <p>
                         Renowned especially for her <strong className="text-white">vibrant Garba performances</strong>, Himali has earned a stellar reputation as one of Gujarat's most prolific singers. Her performances are highly acclaimed, particularly in Mataji's Temples across Gujarat, including Pavagadh, Chotila, Ambaji, and Bhadrakali.

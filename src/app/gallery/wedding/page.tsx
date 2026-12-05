@@ -5,21 +5,31 @@ import Link from "next/link";
 import { buildPageMetadata } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-    title: "Wedding Gallery | Himali Joshi - Professional Wedding Singer",
-    description: "Capturing the magical moments of love and celebration. Explore the wedding performance gallery of Himali Joshi.",
+    title: "Best Wedding Singer in Vadodara & Gujarat | Wedding Concert & Sangeet | Himali Joshi",
+    description: "Book Himali Joshi, the best wedding singer in Vadodara and Gujarat for Sangeet, reception, wedding Garba, and live wedding concerts. Trusted by top wedding organizers across Gujarat.",
     path: "/gallery/wedding",
+    keywords: [
+        "Wedding singer in Vadodara",
+        "Best wedding singer in Vadodara",
+        "Best wedding singer in Gujarat",
+        "Wedding organiser singer",
+        "Wedding organizer singer Gujarat",
+        "Wedding concert singer Vadodara",
+        "Sangeet singer in Vadodara",
+        "Affordable wedding singer Gujarat",
+    ],
 });
 
 const weddingImages = [
-    "/Wedding/Wed 1.jpeg",
-    "/Wedding/wed 2.jpeg",
-    "/Wedding/wed 3.jpeg",
-    "/Wedding/wed 4.jpeg",
-    "/assets/wedding1.png",
-    "/assets/wedding2.png",
-    "/assets/wedding3.png",
-    "/assets/wedding4.png",
-    "/assets/wedding5.png"
+    { src: "/Wedding/Wed 1.jpeg", alt: "Best wedding singer in Vadodara Himali Joshi performing live at a grand wedding reception" },
+    { src: "/Wedding/wed 2.jpeg", alt: "Wedding singer in Gujarat Himali Joshi performing soulful Bollywood songs at a Sangeet night" },
+    { src: "/Wedding/wed 3.jpeg", alt: "Live wedding concert performance in Vadodara by top singer artist Himali Joshi" },
+    { src: "/Wedding/wed 4.jpeg", alt: "Wedding organiser singer booking for luxury destination wedding in Gujarat" },
+    { src: "/assets/wedding1.png", alt: "Traditional Gujarati wedding Garba and Sangeet singer in Vadodara" },
+    { src: "/assets/wedding2.png", alt: "Affordable wedding singer in Vadodara and Gujarat entertaining wedding guests live" },
+    { src: "/assets/wedding3.png", alt: "Wedding concert stage performance by Vadodara singer Himali Joshi" },
+    { src: "/assets/wedding4.png", alt: "Best female wedding singer in Gujarat performing at a royal wedding celebration" },
+    { src: "/assets/wedding5.png", alt: "Live wedding music and Sangeet concert artist in Vadodara Gujarat" },
 ];
 
 export default function WeddingGalleryPage() {
@@ -37,15 +47,18 @@ export default function WeddingGalleryPage() {
                         WEDDING <span className="text-gold italic ml-4 font-allura normal-case tracking-normal">Stories</span>
                     </h1>
                     <div className="h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent" />
+                    <p className="mt-6 max-w-2xl text-sm md:text-base text-gray-300 leading-relaxed">
+                        Celebrate your Sangeet, Garba night, or reception with the <strong className="text-white">best wedding singer in Vadodara &amp; Gujarat</strong> — trusted by leading wedding organizers for unforgettable live wedding concerts.
+                    </p>
                 </div>
 
                 {/* Pure CSS Masonry Grid */}
                 <div className="columns-1 sm:columns-2 md:columns-3 gap-6 mb-32">
-                    {weddingImages.map((src, index) => (
+                    {weddingImages.map((item, index) => (
                         <div key={index} className="inline-block w-full break-inside-avoid relative group rounded-2xl overflow-hidden bg-white/5 border border-white/10 shadow-2xl cursor-pointer mb-6">
                             <Image
-                                src={src}
-                                alt={`Wedding performance by Himali Joshi - ${index + 1}`}
+                                src={item.src}
+                                alt={item.alt}
                                 width={800}
                                 height={1200}
                                 unoptimized

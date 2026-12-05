@@ -51,7 +51,9 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   description: "Official website of Himali Joshi, a top music artist and best singer in Vadodara, Gujarat. Renowned for soulful vocals, live performances, Bollywood covers, and vibrant Garba performances. Available for live shows, events, weddings, and international bookings from India.",
   keywords: [
-    "Himali Joshi", "Vadodara Singer", "Best Singer in Vadodara", "Affordable Singer", "Affordable Singer in Vadodara",
+    "Himali Joshi", "Vadodara Singer", "Best Singer in Vadodara", "Wedding Singer in Vadodara",
+    "Best Wedding Singer in Vadodara", "Best Wedding Singer in Gujarat", "Wedding Organiser Singer",
+    "Wedding Concert Singer Gujarat", "Affordable Singer", "Affordable Singer in Vadodara",
     "Top Singer Artist", "Musician Top Singer Artist", "Top Singer in Vadodara", "Top 5 Singer in Gujarat",
     "Professional Live Performer in Vadodara", "Event Singer in Gujarat", "Playback Singer in India",
     "Music Artist in India", "Garba Singer in Vadodara", "Bollywood Singer for Events", "Devotional Singer in Gujarat",

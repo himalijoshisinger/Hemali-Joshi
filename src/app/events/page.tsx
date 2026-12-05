@@ -3,10 +3,20 @@ import VideosContent from "./VideosContent";
 import { buildPageMetadata } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-    title: "Live Shows & Event Singer in Gujarat | Bollywood & Wedding Singer in India",
-    description: "Experience live performances by Himali Joshi, a premier event singer in Gujarat and top wedding singer in India. Watch exclusive concert and show videos.",
+    title: "Wedding Concert & Live Event Singer in Vadodara, Gujarat | Himali Joshi",
+    description: "Book the best wedding singer and live wedding concert performer in Vadodara and Gujarat. Trusted by wedding organizers for Sangeet, Garba, receptions, and corporate events.",
     path: "/events",
-    keywords: ["Event Singer in Gujarat", "Live Show Singer", "Wedding Singer in India", "Bollywood Singer for Events", "Himali Joshi Live", "International Booking Singer from India"],
+    keywords: [
+        "Wedding singer in Vadodara",
+        "Best wedding singer in Gujarat",
+        "Wedding concert singer",
+        "Wedding organiser singer",
+        "Event Singer in Gujarat",
+        "Live Show Singer",
+        "Wedding Singer in India",
+        "Bollywood Singer for Events",
+        "International Booking Singer from India",
+    ],
 });
 
 export default function EventsPage() {

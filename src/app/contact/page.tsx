@@ -9,7 +9,20 @@ export const metadata: Metadata = buildPageMetadata({
     title: "Book Best Singer in Vadodara | Affordable Singer & Top Singer Artist",
     description: "Book Vadodara singer & top music artist Himali Joshi. Recognized as the best singer in Vadodara offering affordable singer packages for weddings, Garba, corporate events, and international shows.",
     path: "/contact",
-    keywords: ["Vadodara Singer", "Best Singer in Vadodara", "Affordable Singer", "Affordable Singer in Vadodara", "Top Singer Artist", "Musician Top Singer Artist", "International Booking Singer from India", "Wedding Singer Booking"],
+    keywords: [
+        "Vadodara Singer",
+        "Best Singer in Vadodara",
+        "Wedding Singer in Vadodara",
+        "Best Wedding Singer in Gujarat",
+        "Wedding Organiser Singer",
+        "Wedding Concert Singer",
+        "Affordable Singer",
+        "Affordable Singer in Vadodara",
+        "Top Singer Artist",
+        "Musician Top Singer Artist",
+        "International Booking Singer from India",
+        "Wedding Singer Booking",
+    ],
 });
 
 export default function ContactPage() {

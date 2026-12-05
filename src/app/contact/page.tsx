@@ -1,9 +1,29 @@
 import type { Metadata } from "next";
+import Script from "next/script";
 import BookingForm from "@/components/BookingForm";
 import Footer from "@/components/Footer";
 import { Mail, Phone, MapPin } from "lucide-react";
 import ThreeDContactCard from "@/components/ThreeDContactCard";
 import { buildPageMetadata } from "@/utils/seo";
+
+const BOOKING_FAQS = [
+    {
+        question: "Who is the best wedding singer in Vadodara and Gujarat for Sangeet and live wedding concerts?",
+        answer: "Himali Joshi is widely recognized as a top singer artist and one of the best wedding singers in Vadodara and Gujarat. With 500+ global performances, she delivers high-energy live Bollywood, Sufi, and traditional Gujarati Garba sets for Sangeet nights, wedding receptions, and wedding concerts.",
+    },
+    {
+        question: "Can wedding organizers and event planners book Himali Joshi with affordable singer packages?",
+        answer: "Yes. Himali Joshi works closely with wedding organizers, families, and corporate planners across Vadodara, Ahmedabad, Surat, and all of Gujarat, offering transparent, affordable singer packages customized for solo acoustic sets or full live-band wedding concerts.",
+    },
+    {
+        question: "How do I book Himali Joshi as a singer in Vadodara or for destination weddings?",
+        answer: "You can submit the booking form on this page, call management directly at +91 6359012805 (Mon–Sat, 10am–7pm), or email inquiry.himalijoshi@gmail.com with your event date, city, and celebration type for a quick quote within 24 hours.",
+    },
+    {
+        question: "Does Himali Joshi perform outside Vadodara for wedding concerts and corporate events?",
+        answer: "Yes. While based in Vadodara, Gujarat, Himali Joshi performs across India (Ahmedabad, Surat, Rajkot, Mumbai, Udaipur, Jaipur) as well as international destinations including the UAE (Dubai), UK, and USA.",
+    },
+];
 
 export const metadata: Metadata = buildPageMetadata({
     title: "Book Best Singer in Vadodara | Affordable Singer & Top Singer Artist",
@@ -26,8 +46,26 @@ export const metadata: Metadata = buildPageMetadata({
 });
 
 export default function ContactPage() {
+    const faqStructuredData = {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": BOOKING_FAQS.map((faq) => ({
+            "@type": "Question",
+            "name": faq.question,
+            "acceptedAnswer": {
+                "@type": "Answer",
+                "text": faq.answer,
+            },
+        })),
+    };
+
     return (
         <main className="bg-black min-h-screen text-white pt-24 selection:bg-gold selection:text-black overflow-x-hidden">
+            <Script
+                id="booking-faq-schema"
+                type="application/ld+json"
+                dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}
+            />
 
             {/* Hero Section */}
             <section className="relative py-20 px-4 md:px-6 text-center">
@@ -73,6 +111,29 @@ export default function ContactPage() {
 
             {/* Booking Form Section */}
             <BookingForm />
+
+            {/* AEO Booking FAQs */}
+            <section className="container mx-auto px-6 py-16 max-w-4xl">
+                <h2 className="font-serif text-3xl md:text-4xl text-center mb-10 text-white">
+                    Booking <span className="text-gold italic">FAQs</span>
+                </h2>
+                <div className="space-y-4">
+                    {BOOKING_FAQS.map((faq, idx) => (
+                        <details
+                            key={idx}
+                            className="group rounded-2xl border border-white/10 bg-[#0a0a0a] p-6 transition-colors open:border-gold/40"
+                        >
+                            <summary className="cursor-pointer list-none font-serif text-lg text-white flex items-center justify-between gap-4">
+                                <span>{faq.question}</span>
+                                <span className="text-gold text-xl transition-transform group-open:rotate-45">+</span>
+                            </summary>
+                            <p className="mt-4 text-sm md:text-base text-gray-300 leading-relaxed">
+                                {faq.answer}
+                            </p>
+                        </details>
+                    ))}
+                </div>
+            </section>
 
             <Footer />
         </main>

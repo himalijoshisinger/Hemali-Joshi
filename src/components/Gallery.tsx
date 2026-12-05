@@ -3,12 +3,12 @@
 import { useState, useRef } from "react";
 import { motion, AnimatePresence, useMotionValue, useTransform } from "framer-motion";
 import { X } from "lucide-react";
+import Link from "next/link";
 import ArtisticGalleryCard from "./ArtisticGalleryCard";
 import { galleryImages } from "@/data/galleryData";
-import { useRouter } from "next/navigation";
 
 // 💎 HUB PANEL COMPONENT
-function HubPanel({ section, index, onClick }: { section: any, index: number, onClick: () => void }) {
+function HubPanel({ section, index, href }: { section: { id: string; title: string; image: string }, index: number, href: string }) {
     const mouseX = useMotionValue(0.5);
     const mouseY = useMotionValue(0.5);
 
@@ -22,13 +22,17 @@ function HubPanel({ section, index, onClick }: { section: any, index: number, on
     const imgY = useTransform(mouseY, [0, 1], ["2%", "-2%"]);
 
     return (
+        <Link
+            href={href}
+            aria-label={`Explore ${section.title} gallery`}
+            className="group relative flex-1 flex items-center justify-center cursor-pointer overflow-hidden border-b md:border-b-0 md:border-r border-white/5 last:border-0 transition-all duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] hover:flex-[2.5] shadow-[0_0_20px_rgba(212,175,55,0.2)] hover:shadow-[0_0_40px_rgba(212,175,55,0.5)] before:absolute before:inset-0 before:z-20 before:bg-gradient-to-r before:from-transparent before:via-white/10 before:to-transparent before:translate-x-[-200%] before:hover:translate-x-[200%] before:transition-transform before:duration-1000 before:ease-in-out before:rotate-[35deg]"
+        >
         <motion.div
             initial={{ x: 50, opacity: 0 }}
             animate={{ x: 0, opacity: 1 }}
             transition={{ delay: (index % 4) * 0.1, duration: 0.8, ease: "circOut" }}
-            onClick={onClick}
             onMouseMove={handleMouseMove}
-            className="group relative flex-1 flex items-center justify-center cursor-pointer overflow-hidden border-b md:border-b-0 md:border-r border-white/5 last:border-0 transition-all duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] hover:flex-[2.5] shadow-[0_0_20px_rgba(212,175,55,0.2)] hover:shadow-[0_0_40px_rgba(212,175,55,0.5)] before:absolute before:inset-0 before:z-20 before:bg-gradient-to-r before:from-transparent before:via-white/10 before:to-transparent before:translate-x-[-200%] before:hover:translate-x-[200%] before:transition-transform before:duration-1000 before:ease-in-out before:rotate-[35deg]"
+            className="relative w-full h-full flex items-center justify-center"
         >
             {/* Background Image with Parallax & Zoom */}
             <motion.img
@@ -51,11 +55,11 @@ function HubPanel({ section, index, onClick }: { section: any, index: number, on
                 <div className="hidden md:block absolute bottom-12 w-px h-0 group-hover:h-32 bg-gold shadow-[0_0_15px_rgba(212,175,55,0.8)] transition-all duration-700 ease-in-out" />
             </div>
         </motion.div>
+        </Link>
     );
 }
 
 export default function Gallery({ initialCategory = null }: { initialCategory?: string | null }) {
-    const router = useRouter();
     const [selectedImage, setSelectedImage] = useState<string | null>(null);
     const [activeCategory, setActiveCategory] = useState<string | null>(initialCategory);
 
@@ -110,9 +114,7 @@ export default function Gallery({ initialCategory = null }: { initialCategory?: 
                                     key={sec.id}
                                     section={sec}
                                     index={idx}
-                                    onClick={() => {
-                                        router.push(`/gallery/${sec.id}`);
-                                    }}
+                                    href={`/gallery/${sec.id}`}
                                 />
                             ))}
                         </motion.div>

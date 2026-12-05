@@ -64,17 +64,18 @@ export default function Footer() {
                     <div className="space-y-4">
                         <h3 className="text-gold uppercase tracking-widest text-xs font-bold">Connect</h3>
                         <div className="flex gap-4">
-                            <a href="https://www.facebook.com/himali.joshi.2025" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-[#1877F2] bg-[#1877F2] text-white flex items-center justify-center hover:brightness-110 transition-all">
+                            <a href="https://www.facebook.com/himali.joshi.2025" target="_blank" rel="noopener noreferrer" aria-label="Himali Joshi Facebook" className="w-10 h-10 rounded-full border border-[#1877F2] bg-[#1877F2] text-white flex items-center justify-center hover:brightness-110 transition-all">
                                 <Facebook size={18} />
                             </a>
-                            <a href="https://www.instagram.com/singer_himali_joshi_14?igsh=cnAzMWJzeWhwanJq" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-[#E1306C] bg-[#E1306C] text-white flex items-center justify-center hover:brightness-110 transition-all">
+                            <a href="https://www.instagram.com/singer_himali_joshi_14?igsh=cnAzMWJzeWhwanJq" target="_blank" rel="noopener noreferrer" aria-label="Himali Joshi Instagram" className="w-10 h-10 rounded-full border border-[#E1306C] bg-[#E1306C] text-white flex items-center justify-center hover:brightness-110 transition-all">
                                 <Instagram size={18} />
                             </a>
-                            <a href="https://www.youtube.com/channel/UCvyI4RHfXex8nchIYopXLOQ" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full border border-[#FF0000] bg-[#FF0000] text-white flex items-center justify-center hover:brightness-110 transition-all">
+                            <a href="https://www.youtube.com/channel/UCvyI4RHfXex8nchIYopXLOQ" target="_blank" rel="noopener noreferrer" aria-label="Himali Joshi YouTube" className="w-10 h-10 rounded-full border border-[#FF0000] bg-[#FF0000] text-white flex items-center justify-center hover:brightness-110 transition-all">
                                 <Youtube size={18} />
                             </a>
                             <Link
                                 href="/contact#contact"
+                                aria-label="Book Himali Joshi"
                                 onClick={(e) => {
                                     if (pathname === "/contact") {
                                         e.preventDefault();
@@ -85,6 +86,15 @@ export default function Footer() {
                             >
                                 <Mail size={18} />
                             </Link>
+                        </div>
+                        <div className="flex flex-wrap gap-x-4 gap-y-2 pt-2 text-xs text-gray-400">
+                            <Link href="/gallery/wedding" className="hover:text-gold transition-colors">Wedding Singer</Link>
+                            <Link href="/gallery/navratri" className="hover:text-gold transition-colors">Navratri Garba</Link>
+                            <Link href="/gallery/concerts" className="hover:text-gold transition-colors">Live Concerts</Link>
+                            <Link href="/events" className="hover:text-gold transition-colors">Events</Link>
+                            <Link href="/music" className="hover:text-gold transition-colors">Music</Link>
+                            <Link href="/about" className="hover:text-gold transition-colors">About</Link>
+                            <Link href="/contact" className="hover:text-gold transition-colors">Book Now</Link>
                         </div>
                     </div>
 

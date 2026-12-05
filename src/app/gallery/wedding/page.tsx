@@ -53,7 +53,7 @@ export default function WeddingGalleryPage() {
                 </div>
 
                 {/* Pure CSS Masonry Grid */}
-                <div className="columns-1 sm:columns-2 md:columns-3 gap-6 mb-32">
+                <div className="columns-1 sm:columns-2 md:columns-3 gap-6 mb-20">
                     {weddingImages.map((item, index) => (
                         <div key={index} className="inline-block w-full break-inside-avoid relative group rounded-2xl overflow-hidden bg-white/5 border border-white/10 shadow-2xl cursor-pointer mb-6">
                             <Image
@@ -68,6 +68,38 @@ export default function WeddingGalleryPage() {
                         </div>
                     ))}
                 </div>
+
+                {/* Wedding Singer Services Summary for Visitors & Search Engines */}
+                <section className="max-w-4xl mx-auto mb-24 rounded-3xl border border-white/10 bg-[#0a0a0a] p-8 md:p-12 text-center space-y-6">
+                    <h2 className="font-serif text-2xl md:text-4xl text-white">
+                        Book the Best <span className="text-gold italic">Wedding Singer</span> in Vadodara &amp; Gujarat
+                    </h2>
+                    <p className="text-gray-300 text-sm md:text-base leading-relaxed">
+                        From soulful Bollywood melodies for your <strong>Sangeet &amp; Haldi</strong> to high-energy <strong>wedding Garba nights</strong> and grand <strong>live wedding concerts</strong>, Vadodara singer Himali Joshi brings a tailored musical experience for families and leading wedding organizers across Vadodara, Ahmedabad, Surat, Rajkot, and destination venues worldwide.
+                    </p>
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2 text-left text-xs md:text-sm text-gray-300">
+                        <div className="rounded-xl border border-white/10 bg-black/50 p-4">
+                            <strong className="text-gold block mb-1">Sangeet &amp; Reception</strong>
+                            Romantic Bollywood hits, Sufi classics, and customized family celebration playlists.
+                        </div>
+                        <div className="rounded-xl border border-white/10 bg-black/50 p-4">
+                            <strong className="text-gold block mb-1">Wedding Garba &amp; Concert</strong>
+                            Authentic Gujarati folk &amp; vibrant Garba energy for unforgettable wedding nights.
+                        </div>
+                        <div className="rounded-xl border border-white/10 bg-black/50 p-4">
+                            <strong className="text-gold block mb-1">Affordable Singer Packages</strong>
+                            Flexible solo or full-band setups tailored for wedding planners and families.
+                        </div>
+                    </div>
+                    <div className="pt-4">
+                        <Link
+                            href="/contact#contact"
+                            className="inline-block px-8 py-3 bg-gradient-to-r from-gold to-amber text-black rounded-full font-bold uppercase tracking-wider text-xs md:text-sm hover:brightness-110 transition-all"
+                        >
+                            Inquire for Wedding Booking
+                        </Link>
+                    </div>
+                </section>
             </div>
 
             <Footer />

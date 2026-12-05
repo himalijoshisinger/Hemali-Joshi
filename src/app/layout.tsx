@@ -104,6 +104,9 @@ export const metadata: Metadata = {
   icons: {
     icon: "/icon.png",
   },
+  verification: {
+    google: "9-56nWS9NUzG_zor3YXs7doetB4ITOnb1-GY7SvL6Co",
+  },
 };
 
 

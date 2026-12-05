@@ -5,7 +5,7 @@ import Link from "next/link";
 import { buildPageMetadata } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-    title: "Best Wedding Singer in Vadodara & Gujarat | Wedding Concert & Sangeet | Himali Joshi",
+    title: "Best Wedding Singer in Vadodara & Gujarat | Wedding Concert & Sangeet",
     description: "Book Himali Joshi, the best wedding singer in Vadodara and Gujarat for Sangeet, reception, wedding Garba, and live wedding concerts. Trusted by top wedding organizers across Gujarat.",
     path: "/gallery/wedding",
     keywords: [

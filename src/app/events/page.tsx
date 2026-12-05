@@ -3,7 +3,7 @@ import VideosContent from "./VideosContent";
 import { buildPageMetadata } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-    title: "Wedding Concert & Live Event Singer in Vadodara, Gujarat | Himali Joshi",
+    title: "Wedding Concert & Live Event Singer in Vadodara, Gujarat",
     description: "Book the best wedding singer and live wedding concert performer in Vadodara and Gujarat. Trusted by wedding organizers for Sangeet, Garba, receptions, and corporate events.",
     path: "/events",
     keywords: [

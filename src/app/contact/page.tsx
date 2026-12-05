@@ -1,10 +1,11 @@
 import type { Metadata } from "next";
-import Script from "next/script";
 import BookingForm from "@/components/BookingForm";
 import Footer from "@/components/Footer";
+import FaqSection from "@/components/FaqSection";
+import JsonLd from "@/components/JsonLd";
 import { Mail, Phone, MapPin } from "lucide-react";
 import ThreeDContactCard from "@/components/ThreeDContactCard";
-import { buildPageMetadata } from "@/utils/seo";
+import { buildBreadcrumbSchema, buildPageMetadata } from "@/utils/seo";
 
 const BOOKING_FAQS = [
     {
@@ -46,26 +47,17 @@ export const metadata: Metadata = buildPageMetadata({
 });
 
 export default function ContactPage() {
-    const faqStructuredData = {
+    const breadcrumbSchema = {
         "@context": "https://schema.org",
-        "@type": "FAQPage",
-        "mainEntity": BOOKING_FAQS.map((faq) => ({
-            "@type": "Question",
-            "name": faq.question,
-            "acceptedAnswer": {
-                "@type": "Answer",
-                "text": faq.answer,
-            },
-        })),
+        ...buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Contact & Bookings", path: "/contact" },
+        ]),
     };
 
     return (
         <main className="bg-black min-h-screen text-white pt-24 selection:bg-gold selection:text-black overflow-x-hidden">
-            <Script
-                id="booking-faq-schema"
-                type="application/ld+json"
-                dangerouslySetInnerHTML={{ __html: JSON.stringify(faqStructuredData) }}
-            />
+            <JsonLd id="contact-breadcrumb" data={breadcrumbSchema} />
 
             {/* Hero Section */}
             <section className="relative py-20 px-4 md:px-6 text-center">
@@ -113,27 +105,12 @@ export default function ContactPage() {
             <BookingForm />
 
             {/* AEO Booking FAQs */}
-            <section className="container mx-auto px-6 py-16 max-w-4xl">
-                <h2 className="font-serif text-3xl md:text-4xl text-center mb-10 text-white">
-                    Booking <span className="text-gold italic">FAQs</span>
-                </h2>
-                <div className="space-y-4">
-                    {BOOKING_FAQS.map((faq, idx) => (
-                        <details
-                            key={idx}
-                            className="group rounded-2xl border border-white/10 bg-[#0a0a0a] p-6 transition-colors open:border-gold/40"
-                        >
-                            <summary className="cursor-pointer list-none font-serif text-lg text-white flex items-center justify-between gap-4">
-                                <span>{faq.question}</span>
-                                <span className="text-gold text-xl transition-transform group-open:rotate-45">+</span>
-                            </summary>
-                            <p className="mt-4 text-sm md:text-base text-gray-300 leading-relaxed">
-                                {faq.answer}
-                            </p>
-                        </details>
-                    ))}
-                </div>
-            </section>
+            <FaqSection
+                id="booking-faq-schema"
+                headingPrefix="Booking"
+                headingAccent="FAQs"
+                items={BOOKING_FAQS}
+            />
 
             <Footer />
         </main>

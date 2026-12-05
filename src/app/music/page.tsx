@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import MusicContent from "./MusicContent";
-import { buildPageMetadata } from "@/utils/seo";
+import JsonLd from "@/components/JsonLd";
+import { buildBreadcrumbSchema, buildPageMetadata } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
     title: "Top Playback Singer in India | Devotional & Garba Singer in Vadodara | Music Creator",
@@ -10,5 +11,18 @@ export const metadata: Metadata = buildPageMetadata({
 });
 
 export default function MusicPage() {
-    return <MusicContent />;
+    const schema = {
+        "@context": "https://schema.org",
+        ...buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Music", path: "/music" },
+        ]),
+    };
+
+    return (
+        <>
+            <JsonLd id="music-breadcrumb" data={schema} />
+            <MusicContent />
+        </>
+    );
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import ToursContent from "./ToursContent";
-import { buildPageMetadata } from "@/utils/seo";
+import JsonLd from "@/components/JsonLd";
+import { buildBreadcrumbSchema, buildPageMetadata } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
     title: "Book Best Singer in Vadodara | Tours & Live Concerts | Himali Joshi",
@@ -10,5 +11,18 @@ export const metadata: Metadata = buildPageMetadata({
 });
 
 export default function ToursPage() {
-    return <ToursContent />;
+    const schema = {
+        "@context": "https://schema.org",
+        ...buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Tours & Live Concerts", path: "/tours" },
+        ]),
+    };
+
+    return (
+        <>
+            <JsonLd id="tours-breadcrumb" data={schema} />
+            <ToursContent />
+        </>
+    );
 }

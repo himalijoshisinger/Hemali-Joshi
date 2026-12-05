@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
-import { buildPageMetadata } from "@/utils/seo";
+import JsonLd from "@/components/JsonLd";
+import { buildBreadcrumbSchema, buildPageMetadata, SITE_URL } from "@/utils/seo";
 import { Award, Music, Star, User, Mic, Heart, Globe, Quote, Trophy, Crown } from "lucide-react";
 import Footer from "@/components/Footer";
 import DynamicPortrait from "@/components/DynamicPortrait";
@@ -96,8 +97,44 @@ const GENRES = [
 
 
 export default function AboutPage() {
+    const aboutSchema = {
+        "@context": "https://schema.org",
+        "@graph": [
+            buildBreadcrumbSchema([
+                { name: "Home", path: "/" },
+                { name: "About Himali Joshi", path: "/about" },
+            ]),
+            {
+                "@type": "ProfilePage",
+                "@id": `${SITE_URL}/about#profile`,
+                url: `${SITE_URL}/about`,
+                name: "About Himali Joshi - Best Singer in Vadodara & Gujarat",
+                mainEntity: {
+                    "@type": "Person",
+                    "@id": `${SITE_URL}/#person`,
+                    name: "Himali Joshi",
+                    alternateName: ["Hemali Joshi", "Himani Joshi", "Dakla Fame Girl"],
+                    birthDate: "1984-03-14",
+                    jobTitle: "Playback Singer, Wedding Singer & Live Performer",
+                    homeLocation: {
+                        "@type": "Place",
+                        name: "Vadodara, Gujarat, India",
+                    },
+                    url: SITE_URL,
+                    sameAs: [
+                        "https://www.facebook.com/himali.joshi.2025",
+                        "https://www.instagram.com/singer_himali_joshi_14",
+                        "https://www.youtube.com/channel/UCvyI4RHfXex8nchIYopXLOQ",
+                    ],
+                    award: AWARDS.map((a) => `${a.title} - ${a.org} (${a.year})`),
+                },
+            },
+        ],
+    };
+
     return (
         <main className="min-h-screen text-white pt-24">
+            <JsonLd id="about-profile-schema" data={aboutSchema} />
 
             {/* 1. Hero / Header Section */}
             <section className="relative py-12 md:py-20 px-6 text-center overflow-hidden">

@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Footer from "@/components/Footer";
+import FaqSection from "@/components/FaqSection";
+import JsonLd from "@/components/JsonLd";
 import Image from "next/image";
 import Link from "next/link";
-import { buildPageMetadata } from "@/utils/seo";
+import { buildBreadcrumbSchema, buildPageMetadata, SITE_URL } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
     title: "Best Wedding Singer in Vadodara & Gujarat | Wedding Concert & Sangeet",
@@ -32,9 +34,49 @@ const weddingImages = [
     { src: "/assets/wedding5.png", alt: "Live wedding music and Sangeet concert artist in Vadodara Gujarat" },
 ];
 
+const WEDDING_FAQS = [
+    {
+        question: "Why book Himali Joshi as a wedding singer in Vadodara & Gujarat?",
+        answer: "Himali Joshi blends Bollywood romance, soulful Sufi, and authentic Gujarati wedding Garba with a high-energy live stage presence—making her one of the top choices for families and wedding organizers across Vadodara and Gujarat.",
+    },
+    {
+        question: "What wedding events does Himali Joshi perform at?",
+        answer: "She performs live at Sangeet nights, Mehndi & Haldi functions, wedding Garba celebrations, wedding receptions, and grand wedding concerts in Vadodara, Ahmedabad, Surat, Rajkot, and destination wedding venues worldwide.",
+    },
+    {
+        question: "Does she provide affordable wedding singer packages for wedding organizers?",
+        answer: "Yes. Tailored packages are available for both intimate family ceremonies and large-scale wedding concerts organized by wedding planners, with flexible solo or full-band sound arrangements.",
+    },
+];
+
 export default function WeddingGalleryPage() {
+    const weddingSchema = {
+        "@context": "https://schema.org",
+        "@graph": [
+            buildBreadcrumbSchema([
+                { name: "Home", path: "/" },
+                { name: "Gallery", path: "/gallery" },
+                { name: "Wedding Singer Gallery", path: "/gallery/wedding" },
+            ]),
+            {
+                "@type": "ImageGallery",
+                "@id": `${SITE_URL}/gallery/wedding#gallery`,
+                name: "Wedding Singer Performances by Himali Joshi in Vadodara & Gujarat",
+                url: `${SITE_URL}/gallery/wedding`,
+                description: "Photos of live wedding Sangeet, Garba, reception, and wedding concert performances by Himali Joshi in Vadodara and Gujarat.",
+                about: { "@id": `${SITE_URL}/#artist` },
+                associatedMedia: weddingImages.map((img) => ({
+                    "@type": "ImageObject",
+                    contentUrl: `${SITE_URL}${encodeURI(img.src)}`,
+                    description: img.alt,
+                })),
+            },
+        ],
+    };
+
     return (
         <main className="bg-black min-h-screen text-white pt-32 pb-0">
+            <JsonLd id="wedding-gallery-schema" data={weddingSchema} />
             <div className="w-full px-4 md:px-8 max-w-[1600px] mx-auto">
                 {/* Header Section */}
                 <div className="mb-16 text-center relative flex flex-col items-center">
@@ -100,6 +142,13 @@ export default function WeddingGalleryPage() {
                         </Link>
                     </div>
                 </section>
+
+                <FaqSection
+                    id="wedding-faq-schema"
+                    headingPrefix="Wedding Singer"
+                    headingAccent="FAQs"
+                    items={WEDDING_FAQS}
+                />
             </div>
 
             <Footer />

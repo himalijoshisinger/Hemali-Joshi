@@ -17,6 +17,7 @@ export default function StructuredData() {
                 "@id": `${SITE_URL}/#artist`,
                 "name": "Himali Joshi",
                 "alternateName": [
+                    "Himali Joshi's Musical Band",
                     "Himali Joshi Singer",
                     "Hemali Joshi",
                     "Himani Joshi",
@@ -94,14 +95,21 @@ export default function StructuredData() {
             {
                 "@type": "EntertainmentBusiness",
                 "@id": `${SITE_URL}/#localbusiness`,
-                "name": "Himali Joshi - Singer & Live Performer in Vadodara",
+                "name": "Himali Joshi's Musical Band",
+                "alternateName": [
+                    "Himali Joshi",
+                    "Himali Joshi - Singer & Live Performer in Vadodara",
+                    "Best Wedding Singer in Vadodara",
+                ],
                 "url": SITE_URL,
+                "hasMap": "https://share.google/UWdRMoZbb8NPWrZ2O",
                 "image": `${SITE_URL}/icon.png`,
                 "telephone": "+91-6359012805",
                 "email": "inquiry.himalijoshi@gmail.com",
                 "priceRange": "₹₹",
                 "address": {
                     "@type": "PostalAddress",
+                    "streetAddress": "Waghodia",
                     "addressLocality": "Vadodara",
                     "addressRegion": "Gujarat",
                     "addressCountry": "IN",
@@ -127,6 +135,7 @@ export default function StructuredData() {
                     },
                 ],
                 "sameAs": [
+                    "https://share.google/UWdRMoZbb8NPWrZ2O",
                     "https://www.facebook.com/himali.joshi.2025",
                     "https://www.instagram.com/singer_himali_joshi_14",
                     "https://www.youtube.com/channel/UCvyI4RHfXex8nchIYopXLOQ",

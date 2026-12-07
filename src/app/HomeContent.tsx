@@ -56,10 +56,10 @@ export default function HomeContent() {
 
                 {/* Intro / About Teaser */}
                 <section className="py-12 md:py-24 px-4 md:px-6 container mx-auto text-center">
-                    <h1 className="font-serif text-[clamp(2rem,5vw,3.5rem)] mb-6 md:mb-8 leading-tight">Best Singer in <span className="text-gold">Vadodara</span> &amp; Top Singer Artist</h1>
+                    <h1 className="font-serif text-[clamp(2rem,5vw,3.5rem)] mb-6 md:mb-8 leading-tight">Best Singer &amp; <span className="text-gold">Music Artist</span> in Vadodara</h1>
                     <p className="text-base md:text-xl text-gray-300 max-w-3xl mx-auto leading-relaxed mb-8 md:mb-10 px-2 md:px-4">
-                        Himali Joshi is an acclaimed <strong>Vadodara singer</strong>, <strong>playback musician</strong>, and <strong>top singer artist</strong> widely celebrated as the <strong>best singer in Vadodara</strong>, Gujarat, India.
-                        Known for her soulful voice and captivating stage presence, she is also an <strong>affordable singer</strong> with tailored packages for <strong>weddings, corporate events, cultural festivals, live concerts, and traditional garba celebrations</strong> worldwide.
+                        Himali Joshi is an acclaimed <strong>Vadodara singer</strong>, <strong>wedding musician</strong>, and <strong>best music artist in Vadodara</strong>, Gujarat, India.
+                        Widely celebrated as the <strong>best singer in Vadodara</strong> and a trusted <strong>wedding artist singer</strong>, she is also an <strong>affordable music singer in Vadodara</strong> offering customized packages near you for <strong>weddings, Sangeet nights, corporate events, live concerts, and traditional garba celebrations</strong> across Vadodara, Gujarat, and worldwide.
                         Having contributed to album recordings associated with <strong>Yash Raj Audio</strong>, Himali continues to create unforgettable musical experiences for audiences across India and beyond
                     </p>
                     <Link href="/about" className="inline-flex items-center gap-2 text-gold border-b border-gold pb-1 hover:text-white hover:border-white transition-all uppercase tracking-widest text-sm font-bold">

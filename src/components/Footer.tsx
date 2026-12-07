@@ -88,7 +88,8 @@ export default function Footer() {
                             </Link>
                         </div>
                         <div className="flex flex-wrap gap-x-4 gap-y-2 pt-2 text-xs text-gray-400">
-                            <Link href="/gallery/wedding" className="hover:text-gold transition-colors">Wedding Singer</Link>
+                            <Link href="/wedding-singer-vadodara" className="hover:text-gold transition-colors">Vadodara Wedding Singer</Link>
+                            <Link href="/gallery/wedding" className="hover:text-gold transition-colors">Wedding Gallery</Link>
                             <Link href="/gallery/navratri" className="hover:text-gold transition-colors">Navratri Garba</Link>
                             <Link href="/gallery/concerts" className="hover:text-gold transition-colors">Live Concerts</Link>
                             <Link href="/events" className="hover:text-gold transition-colors">Events</Link>

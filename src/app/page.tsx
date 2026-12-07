@@ -2,28 +2,32 @@ import type { Metadata } from "next";
 import HomeContent from "./HomeContent";
 
 export const metadata: Metadata = {
-  title: "Himali Joshi | Best Singer in Vadodara | Top Singer Artist & Musician",
-  description: "Book Himali Joshi, a celebrated Vadodara singer, musician, and top singer artist. Known as the best singer in Vadodara with affordable singer packages for weddings, Garba, corporate events, and international shows.",
+  title: "Himali Joshi | Best Singer & Music Artist in Vadodara | Wedding Singer",
+  description: "Book Himali Joshi, the best singer and best music artist in Vadodara, Gujarat. Trusted wedding singer, wedding musician, and affordable music singer in Vadodara for Sangeet, Garba, receptions, and live concerts near you.",
   keywords: [
+    "wedding singer near me",
+    "wedding singer in vadodara",
+    "best music artist",
+    "best music artist in vadodara",
+    "near music artist vadodara",
+    "music artist near me vadodara",
+    "affordable music singer vadodara",
+    "wedding musician",
+    "wedding artist singer",
+    "best singer in vadodara",
     "Vadodara singer",
-    "Best singer in Vadodara",
     "Affordable singer",
-    "Affordable singer in Vadodara",
     "Top singer artist",
     "Musician top singer artist",
-    "Top 5 Singer in Gujarat",
-    "Playback Singer India",
     "Garba Singer Vadodara",
     "Event Singer in Gujarat",
-    "International Booking Singer from India",
-    "Top Singer in Gujarat",
   ],
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "Himali Joshi | Best Singer in Vadodara | Top Singer Artist & Musician",
-    description: "Book Himali Joshi, a celebrated Vadodara singer, musician, and top singer artist. Known as the best singer in Vadodara with affordable singer packages for weddings, Garba, and live events.",
+    title: "Himali Joshi | Best Singer & Music Artist in Vadodara | Wedding Singer",
+    description: "Book Himali Joshi, the best singer and best music artist in Vadodara. Trusted wedding musician and affordable music singer in Vadodara for weddings, Garba, and live events.",
     url: "/",
   },
 };

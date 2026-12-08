@@ -37,6 +37,7 @@ export default function VideosContent() {
         { id: 18, src: "/C2063.mov", poster: "/assets/C2063_cover.jpg", title: "Audience Love", desc: "Amazing energy and connection with our beautiful audience during the live show.", objectFit: "contain" as const, category: "audience" },
         { id: 19, src: "/review.mp4", poster: "/assets/review_cover.jpg", title: "Client Review", desc: "Wonderful feedback and blessings from our amazing audience.", objectFit: "contain" as const, category: "audience" },
         { id: 12, src: "/assets/vid2.mp4", poster: "/assets/ccl.png", title: "Fan Moments", desc: "Pure joy and unmatched support from our lovely audience during the live show.", category: "audience" },
+        { id: 20, src: "/n1.mp4", poster: "/assets/n1_cover.jpg", title: "Audience Love", desc: "Heartfelt appreciation and unforgettable moments from our live audience.", objectFit: "contain" as const, category: "audience" },
     ];
 
     // Featured video logic

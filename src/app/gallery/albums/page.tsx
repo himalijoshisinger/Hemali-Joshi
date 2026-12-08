@@ -11,6 +11,7 @@ export const metadata: Metadata = buildPageMetadata({
 });
 
 const albumImages = [
+    { src: "/Own Album/rangilo-rass-uk-2026.jpg", title: "Rangilo Rass UK 2026" },
     { src: "/Own Album/Album 2.jpeg", title: "Live Melody" },
     { src: "/Own Album/Album 3.jpeg", title: "Musical Harmony" },
     { src: "/Own Album/Album 4.jpeg", title: "Vocal Essence" },

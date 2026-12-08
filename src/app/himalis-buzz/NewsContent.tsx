@@ -136,6 +136,84 @@ export default function NewsContent() {
 
 
 
+                    {/* 2. MEDIA COVERAGE VIDEOS */}
+                    <section className="container mx-auto px-6 py-12 max-w-7xl">
+                        <motion.div
+                            initial={{ opacity: 0, y: 20 }}
+                            whileInView={{ opacity: 1, y: 0 }}
+                            viewport={{ once: true }}
+                            className="flex flex-col items-center text-center mb-12"
+                        >
+                            <div className="inline-block px-4 py-1 border border-gold/30 rounded-full text-[10px] uppercase tracking-widest text-gold mb-4 bg-gold/5">
+                                Broadcast &amp; Digital Reels
+                            </div>
+                            <h2 className="font-serif text-3xl md:text-5xl text-white">
+                                Media <span className="text-gold italic">Videos</span>
+                            </h2>
+                        </motion.div>
+
+                        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-10">
+                            {[
+                                {
+                                    id: "divya-bhaskar-uk",
+                                    source: "Divya Bhaskar UK",
+                                    badge: "Pre-Navratri London",
+                                    title: "UKની ધરતી પર Gujarati Garbaની ગૂંજ!",
+                                    desc: "Divya Bhaskarના નવા UK Channel દ્વારા Himali Joshiની Pre-Navratriને capture કરવામાં આવી — ગુજરાતી સંસ્કૃતિ, ગરબા અને લંડનના કિંગ્સબરી સ્ટેજની ખાસ ઝલક.",
+                                    src: "/assets/News/divya_bhaskar_uk_prenavratri.mp4",
+                                    poster: "/assets/News/divya_bhaskar_uk_prenavratri.jpg",
+                                    reelUrl: "https://www.instagram.com/reel/Dd3-q5bCeDC/",
+                                },
+                                {
+                                    id: "uk-media-spot",
+                                    source: "UK News Media",
+                                    badge: "International Feature",
+                                    title: "Media Spot in UK",
+                                    desc: "Featured in UK news media for Himali Joshi's signature Garba performances and international musical achievements.",
+                                    src: "/assets/News.mp4",
+                                    poster: "/assets/media_uk.jpg",
+                                },
+                            ].map((video) => (
+                                <div
+                                    key={video.id}
+                                    className="rounded-3xl border border-white/10 bg-[#0a0a0a] p-6 md:p-8 flex flex-col sm:flex-row gap-6 items-center shadow-2xl hover:border-gold/30 transition-colors"
+                                >
+                                    <div className="w-full sm:w-56 shrink-0 aspect-[9/16] rounded-2xl overflow-hidden border border-white/10 bg-black">
+                                        <video
+                                            src={video.src}
+                                            poster={video.poster}
+                                            controls
+                                            playsInline
+                                            preload="metadata"
+                                            className="w-full h-full object-cover"
+                                        />
+                                    </div>
+                                    <div className="flex-1 text-center sm:text-left space-y-4">
+                                        <div className="inline-block px-3 py-1 rounded-full border border-gold/30 bg-gold/10 text-gold text-[10px] uppercase tracking-widest">
+                                            {video.source} • {video.badge}
+                                        </div>
+                                        <h3 className="font-serif text-2xl md:text-3xl text-white leading-snug">
+                                            {video.title}
+                                        </h3>
+                                        <p className="text-gray-300 text-sm leading-relaxed">
+                                            {video.desc}
+                                        </p>
+                                        {video.reelUrl && (
+                                            <a
+                                                href={video.reelUrl}
+                                                target="_blank"
+                                                rel="noopener noreferrer"
+                                                className="inline-flex items-center gap-2 text-xs uppercase tracking-widest text-gold hover:text-white transition-colors pt-1"
+                                            >
+                                                View Original Reel <ExternalLink size={14} />
+                                            </a>
+                                        )}
+                                    </div>
+                                </div>
+                            ))}
+                        </div>
+                    </section>
+
                     {/* 3. PODCAST SECTION */}
                     <section className="container mx-auto px-6 py-16">
                         <div className="relative rounded-3xl overflow-hidden border border-gold/20 bg-gradient-to-br from-[#1a1a1a] to-[#0a0a0a] shadow-[0_30px_80px_rgba(0,0,0,0.8)]">

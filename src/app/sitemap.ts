@@ -7,42 +7,51 @@ const SITEMAP_ROUTES: Array<{
   priority: number;
   images?: string[];
 }> = [
-  {
-    path: "",
-    changeFrequency: "weekly",
-    priority: 1,
-    images: [`${SITE_URL}/icon.png`],
-  },
-  {
-    path: "/wedding-singer-vadodara",
-    changeFrequency: "weekly",
-    priority: 0.95,
-    images: [`${SITE_URL}/Wedding/Wed%201.jpeg`, `${SITE_URL}/assets/wedding1.png`],
-  },
-  {
-    path: "/gallery/wedding",
-    changeFrequency: "weekly",
-    priority: 0.9,
-    images: [
-      `${SITE_URL}/Wedding/Wed%201.jpeg`,
-      `${SITE_URL}/Wedding/wed%202.jpeg`,
-      `${SITE_URL}/Wedding/wed%203.jpeg`,
-      `${SITE_URL}/Wedding/wed%204.jpeg`,
-    ],
-  },
-  { path: "/contact", changeFrequency: "weekly", priority: 0.9 },
-  { path: "/about", changeFrequency: "monthly", priority: 0.9 },
-  { path: "/music", changeFrequency: "weekly", priority: 0.9 },
-  { path: "/tours", changeFrequency: "weekly", priority: 0.9 },
-  { path: "/events", changeFrequency: "weekly", priority: 0.85 },
-  { path: "/himalis-buzz", changeFrequency: "weekly", priority: 0.7 },
-  { path: "/gallery", changeFrequency: "monthly", priority: 0.7 },
-  { path: "/gallery/navratri", changeFrequency: "monthly", priority: 0.7 },
-  { path: "/gallery/concerts", changeFrequency: "monthly", priority: 0.7 },
-  { path: "/gallery/albums", changeFrequency: "monthly", priority: 0.6 },
-  { path: "/gallery/brands", changeFrequency: "monthly", priority: 0.6 },
-  { path: "/gallery/celebrities", changeFrequency: "monthly", priority: 0.6 },
-];
+    {
+      path: "",
+      changeFrequency: "weekly",
+      priority: 1,
+      images: [`${SITE_URL}/icon.png`],
+    },
+    {
+      path: "/wedding-singer-vadodara",
+      changeFrequency: "weekly",
+      priority: 0.95,
+      images: [`${SITE_URL}/Wedding/Wed%201.jpeg`, `${SITE_URL}/assets/wedding1.png`],
+    },
+    {
+      path: "/gallery/wedding",
+      changeFrequency: "weekly",
+      priority: 0.9,
+      images: [
+        `${SITE_URL}/Wedding/Wed%201.jpeg`,
+        `${SITE_URL}/Wedding/wed%202.jpeg`,
+        `${SITE_URL}/Wedding/wed%203.jpeg`,
+        `${SITE_URL}/Wedding/wed%204.jpeg`,
+      ],
+    },
+    { path: "/contact", changeFrequency: "weekly", priority: 0.9 },
+    { path: "/about", changeFrequency: "monthly", priority: 0.9 },
+    { path: "/music", changeFrequency: "weekly", priority: 0.9 },
+    { path: "/tours", changeFrequency: "weekly", priority: 0.9 },
+    { path: "/events", changeFrequency: "weekly", priority: 0.85 },
+    { path: "/himalis-buzz", changeFrequency: "weekly", priority: 0.7 },
+    { path: "/gallery", changeFrequency: "monthly", priority: 0.7 },
+    {
+      path: "/gallery/navratri",
+      changeFrequency: "weekly",
+      priority: 0.9,
+      images: [
+        `${SITE_URL}/Navratri/Nav%201.jpeg`,
+        `${SITE_URL}/Navratri/Nav%202.jpeg`,
+        `${SITE_URL}/Navratri/Nav%203.jpeg`,
+      ],
+    },
+    { path: "/gallery/concerts", changeFrequency: "monthly", priority: 0.7 },
+    { path: "/gallery/albums", changeFrequency: "monthly", priority: 0.6 },
+    { path: "/gallery/brands", changeFrequency: "monthly", priority: 0.6 },
+    { path: "/gallery/celebrities", changeFrequency: "monthly", priority: 0.6 },
+  ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const lastModified = new Date();
@@ -55,3 +64,4 @@ export default function sitemap(): MetadataRoute.Sitemap {
     ...(images ? { images } : {}),
   }));
 }
+

@@ -1,30 +1,93 @@
 import type { Metadata } from "next";
 import Footer from "@/components/Footer";
+import FaqSection from "@/components/FaqSection";
+import JsonLd from "@/components/JsonLd";
 import Image from "next/image";
 import Link from "next/link";
-import { buildPageMetadata } from "@/utils/seo";
+import { buildBreadcrumbSchema, buildPageMetadata, SITE_URL } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-    title: "Navratri Gallery | Himali Joshi - Professional Singer",
-    description: "Capturing the vibrant moments of Navratri celebration. Explore the Navratri performance gallery of Himali Joshi.",
+    title: "Best Garba Singer in Vadodara & Gujarat | Navratri & Wedding Garba Performer",
+    description: "Book Himali Joshi, a celebrated Garba singer in Vadodara and top folk artist in Gujarat. Available for Navratri Mahotsav, wedding Garba nights, Dakla, Lagna Geet & live orchestra concerts.",
     path: "/gallery/navratri",
+    keywords: [
+        "Garba singer in vadodara",
+        "Best garba singer in vadodara",
+        "Best garba singer in gujarat",
+        "Navratri singer vadodara",
+        "Wedding garba singer vadodara",
+        "Gujarati folk singer vadodara",
+        "Dakla fame girl Himali Joshi",
+        "Lagna Geet singer Vadodara",
+    ],
 });
 
 const navratriImages = [
-    "/Navratri/Nav 1.jpeg",
-    "/Navratri/Nav 2.jpeg",
-    "/Navratri/Nav 3.jpeg",
-    "/assets/garba3.png",
-    "/Navratri/Nav 4.jpeg",
-    "/Navratri/Nav 5.jpeg",
-    "/Navratri/Nav 6.jpeg",
-    "/assets/garba4.png",
-    "/Navratri/Nav 7.jpeg"
+    { src: "/Navratri/Nav 1.jpeg", alt: "Best Garba singer in Vadodara Himali Joshi performing live during Navratri" },
+    { src: "/Navratri/Nav 2.jpeg", alt: "Traditional Gujarati Garba night live concert by Vadodara singer Himali Joshi" },
+    { src: "/Navratri/Nav 3.jpeg", alt: "Navratri singer in Vadodara performing Dakla and folk Garba on stage" },
+    { src: "/assets/garba3.png", alt: "High energy wedding Garba and Navratri performance in Gujarat" },
+    { src: "/Navratri/Nav 4.jpeg", alt: "Top female Garba singer in Gujarat entertaining thousands of Garba lovers" },
+    { src: "/Navratri/Nav 5.jpeg", alt: "Live Gujarati folk and Garba orchestra performance in Vadodara" },
+    { src: "/Navratri/Nav 6.jpeg", alt: "Himali Joshi performing traditional Mataji Garba and Dakla in Gujarat" },
+    { src: "/assets/garba4.png", alt: "Wedding Garba and Sangeet singer in Vadodara live stage moment" },
+    { src: "/Navratri/Nav 7.jpeg", alt: "Navratri Garba concert by Himali Joshi's Musical Band in Vadodara" },
+];
+
+const NAVRATRI_FAQS = [
+    {
+        question: "Who is a top Garba singer in Vadodara for Navratri and wedding Garba nights?",
+        answer: "Himali Joshi (widely known as the 'Dakla Fame Girl' and leader of Himali Joshi's Musical Band in Vadodara) is a leading Garba and Gujarati folk singer performing at Navratri Mahotsavs, temple events, and luxury wedding Garba nights across Vadodara, Gujarat, and internationally.",
+    },
+    {
+        question: "Can we book Himali Joshi for wedding Garba, Lagna Geet, and traditional Gujarati nights?",
+        answer: "Yes. Along with Navratri Garba concerts, Himali Joshi performs authentic Gujarati Lagna Geet, traditional wedding Garba, and folk sets with a live orchestra and full sound setup.",
+    },
+    {
+        question: "How do event organizers book a Garba night in Vadodara or Gujarat?",
+        answer: "Event organizers and families can check Navratri or wedding Garba booking availability by calling +91 6359012805, emailing inquiry.himalijoshi@gmail.com, or submitting the Contact page booking form.",
+    },
 ];
 
 export default function NavratriGalleryPage() {
+    const navratriSchema = {
+        "@context": "https://schema.org",
+        "@graph": [
+            buildBreadcrumbSchema([
+                { name: "Home", path: "/" },
+                { name: "Gallery", path: "/gallery" },
+                { name: "Garba & Navratri Singer Vadodara", path: "/gallery/navratri" },
+            ]),
+            {
+                "@type": "Service",
+                "@id": `${SITE_URL}/gallery/navratri#garba-service`,
+                name: "Garba Singer & Navratri Live Concert Performer in Vadodara",
+                serviceType: "Navratri Garba Singer, Wedding Garba, Dakla & Gujarati Folk Orchestra",
+                provider: { "@id": `${SITE_URL}/#localbusiness` },
+                areaServed: [
+                    { "@type": "City", name: "Vadodara" },
+                    { "@type": "State", "name": "Gujarat" },
+                    { "@type": "Country", name: "India" },
+                ],
+            },
+            {
+                "@type": "ImageGallery",
+                "@id": `${SITE_URL}/gallery/navratri#gallery`,
+                name: "Garba & Navratri Performances by Himali Joshi in Vadodara",
+                url: `${SITE_URL}/gallery/navratri`,
+                about: { "@id": `${SITE_URL}/#artist` },
+                associatedMedia: navratriImages.map((img) => ({
+                    "@type": "ImageObject",
+                    contentUrl: `${SITE_URL}${encodeURI(img.src)}`,
+                    description: img.alt,
+                })),
+            },
+        ],
+    };
+
     return (
         <main className="bg-black min-h-screen text-white pt-32 pb-0">
+            <JsonLd id="navratri-gallery-schema" data={navratriSchema} />
             <div className="w-full px-4 md:px-8 max-w-[1600px] mx-auto">
                 {/* Header Section */}
                 <div className="mb-16 text-center relative flex flex-col items-center">
@@ -32,20 +95,23 @@ export default function NavratriGalleryPage() {
                         <span className="group-hover:-translate-x-1 transition-transform">←</span>
                         <span className="hidden md:inline tracking-widest text-sm font-bold uppercase">Back to Hub</span>
                     </Link>
-                    
+
                     <h1 className="font-serif text-4xl md:text-6xl mb-6 tracking-tighter uppercase">
                         NAVRATRI <span className="text-gold italic ml-4 font-allura normal-case tracking-normal">Nights</span>
                     </h1>
                     <div className="h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent" />
+                    <p className="mt-6 max-w-2xl text-sm md:text-base text-gray-300 leading-relaxed">
+                        Experience authentic Gujarati folk, Dakla, Lagna Geet, and high-energy Garba with <strong className="text-white">Garba singer in Vadodara</strong> Himali Joshi — performing across Vadodara, Gujarat, and international Navratri stages.
+                    </p>
                 </div>
-                
+
                 {/* Pure CSS Masonry Grid */}
-                <div className="columns-1 sm:columns-2 md:columns-3 gap-6 mb-32">
-                    {navratriImages.map((src, index) => (
+                <div className="columns-1 sm:columns-2 md:columns-3 gap-6 mb-20">
+                    {navratriImages.map((item, index) => (
                         <div key={index} className="inline-block w-full break-inside-avoid relative group rounded-2xl overflow-hidden bg-white/5 border border-white/10 shadow-2xl cursor-pointer mb-6">
                             <Image
-                                src={src}
-                                alt={`Navratri performance by Himali Joshi - ${index + 1}`}
+                                src={item.src}
+                                alt={item.alt}
                                 width={800}
                                 height={1200}
                                 unoptimized
@@ -55,8 +121,32 @@ export default function NavratriGalleryPage() {
                         </div>
                     ))}
                 </div>
+
+                <section className="max-w-4xl mx-auto mb-16 rounded-3xl border border-white/10 bg-[#0a0a0a] p-8 md:p-12 text-center space-y-6">
+                    <h2 className="font-serif text-2xl md:text-4xl text-white">
+                        Book a <span className="text-gold italic">Garba Singer</span> in Vadodara &amp; Gujarat
+                    </h2>
+                    <p className="text-gray-300 text-sm md:text-base leading-relaxed">
+                        Renowned as the <strong>&ldquo;Dakla Fame Girl&rdquo;</strong>, <strong>Vadodara singer</strong> Himali Joshi brings electrifying traditional Garba, Mataji&apos;s devotional songs, and wedding Garba energy with a full live orchestra and sound setup for Navratri grounds, corporate celebrations, and family weddings.
+                    </p>
+                    <div>
+                        <Link
+                            href="/contact#contact"
+                            className="inline-block px-8 py-3 bg-gradient-to-r from-gold to-amber text-black rounded-full font-bold uppercase tracking-wider text-xs md:text-sm hover:brightness-110 transition-all"
+                        >
+                            Book Navratri or Wedding Garba
+                        </Link>
+                    </div>
+                </section>
+
+                <FaqSection
+                    id="navratri-faq-schema"
+                    headingPrefix="Garba Singer"
+                    headingAccent="FAQs"
+                    items={NAVRATRI_FAQS}
+                />
             </div>
-            
+
             <Footer />
         </main>
     );

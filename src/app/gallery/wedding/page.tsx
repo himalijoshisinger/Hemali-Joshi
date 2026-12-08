@@ -7,18 +7,22 @@ import Link from "next/link";
 import { buildBreadcrumbSchema, buildPageMetadata, SITE_URL } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-    title: "Best Wedding Singer in Vadodara & Gujarat | Wedding Concert & Sangeet",
-    description: "Book Himali Joshi, the best wedding singer in Vadodara and Gujarat for Sangeet, reception, wedding Garba, and live wedding concerts. Trusted by top wedding organizers across Gujarat.",
+    title: "Best Wedding Singer & Music Artist in Vadodara | Affordable Wedding Musician",
+    description: "Book Himali Joshi (Himali Joshi's Musical Band), the best singer & best music artist in Vadodara. Affordable music singer, wedding musician & wedding artist singer for Sangeet, Garba, Lagna Geet, live orchestra & wedding concerts near you in Vadodara & Gujarat.",
     path: "/gallery/wedding",
     keywords: [
-        "Wedding singer in Vadodara",
-        "Best wedding singer in Vadodara",
-        "Best wedding singer in Gujarat",
+        "Best singer in vadodara",
+        "Vadodara singer",
+        "Wedding singer in vadodara",
+        "Wedding singer near me",
+        "Best music artist in vadodara",
+        "Affordable music singer vadodara",
+        "Wedding musician",
+        "Wedding artist singer",
+        "Best wedding singer in gujarat",
+        "Lagna Geet singer Vadodara",
+        "Wedding orchestra Vadodara",
         "Wedding organiser singer",
-        "Wedding organizer singer Gujarat",
-        "Wedding concert singer Vadodara",
-        "Sangeet singer in Vadodara",
-        "Affordable wedding singer Gujarat",
     ],
 });
 
@@ -36,16 +40,20 @@ const weddingImages = [
 
 const WEDDING_FAQS = [
     {
-        question: "Why book Himali Joshi as a wedding singer in Vadodara & Gujarat?",
-        answer: "Himali Joshi blends Bollywood romance, soulful Sufi, and authentic Gujarati wedding Garba with a high-energy live stage presence—making her one of the top choices for families and wedding organizers across Vadodara and Gujarat.",
+        question: "Who is the best wedding singer and best music artist in Vadodara for Sangeet & Garba?",
+        answer: "Himali Joshi (Himali Joshi's Musical Band, Waghodia, Vadodara) is widely rated among the best singers and music artists in Vadodara & Gujarat, performing live Bollywood, Sufi, Lagna Geet, traditional Gujarati songs, and high-energy Garba for Sangeet nights and receptions.",
     },
     {
-        question: "What wedding events does Himali Joshi perform at?",
-        answer: "She performs live at Sangeet nights, Mehndi & Haldi functions, wedding Garba celebrations, wedding receptions, and grand wedding concerts in Vadodara, Ahmedabad, Surat, Rajkot, and destination wedding venues worldwide.",
+        question: "Can I book an affordable music singer and wedding musician near me in Vadodara?",
+        answer: "Yes. Serving Waghodia, Alkapuri, Gotri, Akota, Manjalpur, and all of Vadodara & Gujarat, Himali Joshi offers affordable music singer packages ranging from intimate acoustic setups to full live-band wedding orchestra concerts.",
     },
     {
-        question: "Does she provide affordable wedding singer packages for wedding organizers?",
-        answer: "Yes. Tailored packages are available for both intimate family ceremonies and large-scale wedding concerts organized by wedding planners, with flexible solo or full-band sound arrangements.",
+        question: "Do wedding packages include live orchestra, instrumentalists, and sound equipment?",
+        answer: "Yes. As an experienced wedding artist singer and musical band, Himali Joshi performs with seasoned instrumentalists and coordinates complete live orchestra and sound equipment requirements directly with families and wedding organizers.",
+    },
+    {
+        question: "How do I check booking availability for wedding dates in Vadodara & Gujarat?",
+        answer: "Check booking availability anytime via the Contact page, by calling +91 6359012805 (Mon–Sat, 10am–7pm), or emailing inquiry.himalijoshi@gmail.com with your event date and venue.",
     },
 ];
 
@@ -59,11 +67,23 @@ export default function WeddingGalleryPage() {
                 { name: "Wedding Singer Gallery", path: "/gallery/wedding" },
             ]),
             {
+                "@type": "Service",
+                "@id": `${SITE_URL}/gallery/wedding#wedding-service`,
+                name: "Wedding Singer, Wedding Musician & Best Music Artist in Vadodara",
+                serviceType: "Wedding Singer, Sangeet, Garba, Lagna Geet, Live Orchestra & Wedding Concert",
+                provider: { "@id": `${SITE_URL}/#localbusiness` },
+                areaServed: [
+                    { "@type": "City", "name": "Vadodara" },
+                    { "@type": "State", "name": "Gujarat" },
+                    { "@type": "Country", "name": "India" },
+                ],
+            },
+            {
                 "@type": "ImageGallery",
                 "@id": `${SITE_URL}/gallery/wedding#gallery`,
                 name: "Wedding Singer Performances by Himali Joshi in Vadodara & Gujarat",
                 url: `${SITE_URL}/gallery/wedding`,
-                description: "Photos of live wedding Sangeet, Garba, reception, and wedding concert performances by Himali Joshi in Vadodara and Gujarat.",
+                description: "Photos of live wedding Sangeet, Garba, Lagna Geet, orchestra, and wedding concert performances by Himali Joshi in Vadodara and Gujarat.",
                 about: { "@id": `${SITE_URL}/#artist` },
                 associatedMedia: weddingImages.map((img) => ({
                     "@type": "ImageObject",
@@ -90,7 +110,7 @@ export default function WeddingGalleryPage() {
                     </h1>
                     <div className="h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent" />
                     <p className="mt-6 max-w-2xl text-sm md:text-base text-gray-300 leading-relaxed">
-                        Celebrate your Sangeet, Garba night, or reception with the <strong className="text-white">best wedding singer in Vadodara &amp; Gujarat</strong> — trusted by leading wedding organizers for unforgettable live wedding concerts.
+                        Celebrate your Sangeet, Garba, Lagna Geet, or reception with the <strong className="text-white">best singer &amp; music artist in Vadodara</strong> — an experienced <strong className="text-white">wedding musician</strong> and <strong className="text-white">affordable music singer</strong> available near you across Vadodara &amp; Gujarat.
                     </p>
                 </div>
 
@@ -117,20 +137,20 @@ export default function WeddingGalleryPage() {
                         Book the Best <span className="text-gold italic">Wedding Singer</span> in Vadodara &amp; Gujarat
                     </h2>
                     <p className="text-gray-300 text-sm md:text-base leading-relaxed">
-                        From soulful Bollywood melodies for your <strong>Sangeet &amp; Haldi</strong> to high-energy <strong>wedding Garba nights</strong> and grand <strong>live wedding concerts</strong>, Vadodara singer Himali Joshi brings a tailored musical experience for families and leading wedding organizers across Vadodara, Ahmedabad, Surat, Rajkot, and destination venues worldwide.
+                        From soulful Bollywood melodies for your <strong>Sangeet &amp; Haldi</strong> to traditional <strong>Lagna Geet</strong>, energetic <strong>wedding Garba nights</strong>, and full-band <strong>live wedding concerts &amp; orchestra</strong> with complete sound equipment support, <strong>Vadodara singer</strong> Himali Joshi (<strong>Himali Joshi&apos;s Musical Band</strong>) brings a tailored musical experience near you across Vadodara, Ahmedabad, Surat, Rajkot, and destination venues worldwide.
                     </p>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2 text-left text-xs md:text-sm text-gray-300">
                         <div className="rounded-xl border border-white/10 bg-black/50 p-4">
-                            <strong className="text-gold block mb-1">Sangeet &amp; Reception</strong>
-                            Romantic Bollywood hits, Sufi classics, and customized family celebration playlists.
+                            <strong className="text-gold block mb-1">Sangeet, Lagna Geet &amp; Reception</strong>
+                            Romantic Bollywood hits, Sufi classics, traditional Lagna Geet, and customized playlists.
                         </div>
                         <div className="rounded-xl border border-white/10 bg-black/50 p-4">
-                            <strong className="text-gold block mb-1">Wedding Garba &amp; Concert</strong>
-                            Authentic Gujarati folk &amp; vibrant Garba energy for unforgettable wedding nights.
+                            <strong className="text-gold block mb-1">Wedding Orchestra &amp; Sound Setup</strong>
+                            Live wedding musician team with professional instrumentalists and sound equipment coordination.
                         </div>
                         <div className="rounded-xl border border-white/10 bg-black/50 p-4">
-                            <strong className="text-gold block mb-1">Affordable Singer Packages</strong>
-                            Flexible solo or full-band setups tailored for wedding planners and families.
+                            <strong className="text-gold block mb-1">Affordable Music Singer Packages</strong>
+                            Flexible booking availability and packages for families and wedding organizers in Vadodara.
                         </div>
                     </div>
                     <div className="pt-4">

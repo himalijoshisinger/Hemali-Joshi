@@ -83,7 +83,10 @@ export default function StructuredData() {
                     "Performance Arts",
                     "Indian Music",
                     "Garba Events",
+                    "Lagna Geet & Traditional Gujarati Wedding Songs",
                     "Bollywood Soundtrack",
+                    "Live Orchestra & Instrumental Performances",
+                    "Live Sound Equipment & Stage Setup",
                     "Studio Recording",
                     "Wedding Singer Performances",
                     "Wedding Sangeet & Reception Concerts",
@@ -168,21 +171,21 @@ export default function StructuredData() {
                             "@type": "Offer",
                             "itemOffered": {
                                 "@type": "Service",
-                                "name": "Wedding Singer in Vadodara & Gujarat (Sangeet, Reception & Garba)",
+                                "name": "Wedding Singer in Vadodara & Gujarat (Sangeet, Lagna Geet, Reception & Garba)",
                             },
                         },
                         {
                             "@type": "Offer",
                             "itemOffered": {
                                 "@type": "Service",
-                                "name": "Wedding Organiser Singer & Live Band Wedding Concert",
+                                "name": "Wedding Organiser Singer, Live Orchestra & Sound Setup",
                             },
                         },
                         {
                             "@type": "Offer",
                             "itemOffered": {
                                 "@type": "Service",
-                                "name": "Affordable Wedding & Corporate Event Singer Packages",
+                                "name": "Affordable Music Singer & Garba Performer Packages in Vadodara",
                             },
                         },
                     ],

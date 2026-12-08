@@ -56,7 +56,10 @@ export default function Footer() {
                     <div className="space-y-4">
                         <h2 className="font-serif text-3xl text-gold">Himali Joshi</h2>
                         <p className="text-gray-400 text-sm leading-relaxed max-w-xs">
-                            The <strong>best singer in Vadodara</strong> and the top <strong>playback & Garba singer in Gujarat</strong>. Experience world-class live performances for weddings, events, and corporate events.
+                            The <strong>best singer &amp; best music artist in Vadodara</strong>, <strong>wedding musician</strong>, and top <strong>Garba singer in Vadodara, Gujarat</strong>.
+                        </p>
+                        <p className="text-gray-500 text-xs leading-relaxed max-w-xs">
+                            Ambalal Park, Waghodia Rd, Vallabh Vatika Society, Waghodia, Vadodara, Gujarat 390019 · <a href="tel:+916359012805" className="hover:text-gold transition-colors">+91 63590 12805</a>
                         </p>
                     </div>
 

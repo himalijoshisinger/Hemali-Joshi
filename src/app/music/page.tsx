@@ -4,10 +4,20 @@ import JsonLd from "@/components/JsonLd";
 import { buildBreadcrumbSchema, buildPageMetadata } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-    title: "Top Playback Singer in India | Devotional & Garba Singer in Vadodara | Music Creator",
-    description: "Listen to original tracks and Bollywood covers by Himali Joshi, a leading playback singer in India, music creator, and top Garba singer in Vadodara.",
+    title: "Best Music Artist in Vadodara | Garba Singer & Wedding Musician",
+    description: "Listen to Himali Joshi, a celebrated best music artist in Vadodara, Garba singer in Vadodara, and wedding musician. Stream Bollywood, Garba, Dakla, and devotional albums across India & globally.",
     path: "/music",
-    keywords: ["Playback Singer in India", "Music Creator", "Garba Singer in Vadodara", "Devotional Singer", "Bollywood Singer", "Best Singer in India"],
+    keywords: [
+        "Best music artist in vadodara",
+        "Best music artist",
+        "Garba singer in vadodara",
+        "Wedding musician",
+        "Playback Singer in India",
+        "Music Creator",
+        "Devotional Singer",
+        "Bollywood Singer",
+        "Best singer in vadodara",
+    ],
 });
 
 export default function MusicPage() {

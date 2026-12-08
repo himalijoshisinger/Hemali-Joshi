@@ -55,11 +55,14 @@ export default function StructuredData() {
                     "https://www.facebook.com/himali.joshi.2025",
                     "https://www.instagram.com/singer_himali_joshi_14",
                     "https://www.youtube.com/channel/UCvyI4RHfXex8nchIYopXLOQ",
+                    "https://www.youtube.com/@himalijoshi9314",
                 ],
                 "address": {
                     "@type": "PostalAddress",
+                    "streetAddress": "Ambalal Park, Waghodia Rd, Vallabh Vatika society, Waghodia",
                     "addressLocality": "Vadodara",
                     "addressRegion": "Gujarat",
+                    "postalCode": "390019",
                     "addressCountry": "IN",
                 },
                 "contactPoint": {
@@ -117,9 +120,10 @@ export default function StructuredData() {
                 "priceRange": "₹₹",
                 "address": {
                     "@type": "PostalAddress",
-                    "streetAddress": "Waghodia",
+                    "streetAddress": "Ambalal Park, Waghodia Rd, Vallabh Vatika society, Waghodia",
                     "addressLocality": "Vadodara",
                     "addressRegion": "Gujarat",
+                    "postalCode": "390019",
                     "addressCountry": "IN",
                 },
                 "geo": {
@@ -147,6 +151,7 @@ export default function StructuredData() {
                     "https://www.facebook.com/himali.joshi.2025",
                     "https://www.instagram.com/singer_himali_joshi_14",
                     "https://www.youtube.com/channel/UCvyI4RHfXex8nchIYopXLOQ",
+                    "https://www.youtube.com/@himalijoshi9314",
                 ],
             },
             {

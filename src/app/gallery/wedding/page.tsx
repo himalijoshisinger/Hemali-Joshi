@@ -134,10 +134,10 @@ export default function WeddingGalleryPage() {
                 {/* Wedding Singer Services Summary for Visitors & Search Engines */}
                 <section className="max-w-4xl mx-auto mb-24 rounded-3xl border border-white/10 bg-[#0a0a0a] p-8 md:p-12 text-center space-y-6">
                     <h2 className="font-serif text-2xl md:text-4xl text-white">
-                        Book the Best <span className="text-gold italic">Wedding Singer</span> in Vadodara &amp; Gujarat
+                        Book the <span className="text-gold italic">Best Music Artist</span> &amp; <span className="text-gold italic">Wedding Musician</span> in Vadodara
                     </h2>
                     <p className="text-gray-300 text-sm md:text-base leading-relaxed">
-                        From soulful Bollywood melodies for your <strong>Sangeet &amp; Haldi</strong> to traditional <strong>Lagna Geet</strong>, energetic <strong>wedding Garba nights</strong>, and full-band <strong>live wedding concerts &amp; orchestra</strong> with complete sound equipment support, <strong>Vadodara singer</strong> Himali Joshi (<strong>Himali Joshi&apos;s Musical Band</strong>) brings a tailored musical experience near you across Vadodara, Ahmedabad, Surat, Rajkot, and destination venues worldwide.
+                        Looking for a <strong>wedding singer near me</strong> or a <strong>Garba singer in Vadodara</strong>? From soulful Bollywood melodies for your <strong>Sangeet &amp; Haldi</strong> to traditional <strong>Lagna Geet</strong>, energetic <strong>wedding Garba nights</strong>, and full-band <strong>live wedding concerts &amp; orchestra</strong> with complete sound equipment support, <strong>best singer in Vadodara</strong> Himali Joshi (<strong>Himali Joshi&apos;s Musical Band</strong>, Waghodia Rd, Vadodara) brings a tailored musical experience near you across Vadodara, Ahmedabad, Surat, Rajkot, and destination venues worldwide.
                     </p>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2 text-left text-xs md:text-sm text-gray-300">
                         <div className="rounded-xl border border-white/10 bg-black/50 p-4">

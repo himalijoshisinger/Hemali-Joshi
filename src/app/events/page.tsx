@@ -4,19 +4,19 @@ import JsonLd from "@/components/JsonLd";
 import { buildBreadcrumbSchema, buildPageMetadata, SITE_URL } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-    title: "Wedding Concert & Live Event Singer in Vadodara, Gujarat",
-    description: "Book the best wedding singer and live wedding concert performer in Vadodara and Gujarat. Trusted by wedding organizers for Sangeet, Garba, receptions, and corporate events.",
+    title: "Garba Singer, Wedding Musician & Live Event Artist in Vadodara",
+    description: "Watch live performances by Himali Joshi — Garba singer in Vadodara, wedding singer near you, wedding musician, and best music artist in Vadodara for weddings, Sangeet, Garba & live concerts.",
     path: "/events",
     keywords: [
+        "Garba singer in vadodara",
+        "Wedding singer near me",
+        "Best music artist in vadodara",
+        "Wedding musician",
         "Wedding singer in Vadodara",
         "Best wedding singer in Gujarat",
         "Wedding concert singer",
         "Wedding organiser singer",
         "Event Singer in Gujarat",
-        "Live Show Singer",
-        "Wedding Singer in India",
-        "Bollywood Singer for Events",
-        "International Booking Singer from India",
     ],
 });
 

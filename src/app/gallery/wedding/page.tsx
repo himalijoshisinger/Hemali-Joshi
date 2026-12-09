@@ -153,12 +153,18 @@ export default function WeddingGalleryPage() {
                             Flexible booking availability and packages for families and wedding organizers in Vadodara.
                         </div>
                     </div>
-                    <div className="pt-4">
+                    <div className="pt-4 flex flex-wrap justify-center gap-4">
                         <Link
                             href="/contact#contact"
                             className="inline-block px-8 py-3 bg-gradient-to-r from-gold to-amber text-black rounded-full font-bold uppercase tracking-wider text-xs md:text-sm hover:brightness-110 transition-all"
                         >
                             Inquire for Wedding Booking
+                        </Link>
+                        <Link
+                            href="/wedding-singer-vadodara"
+                            className="inline-block px-8 py-3 border border-gold/40 text-gold rounded-full font-semibold uppercase tracking-wider text-xs md:text-sm hover:bg-gold/10 transition-all"
+                        >
+                            Wedding Singer &amp; Musician Packages
                         </Link>
                     </div>
                 </section>

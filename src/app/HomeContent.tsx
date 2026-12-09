@@ -62,9 +62,17 @@ export default function HomeContent() {
                         Searching for a <strong>wedding singer near me</strong> or an <strong>affordable music singer in Vadodara</strong>? Celebrated as the <strong>best singer in Vadodara</strong> and a trusted <strong>wedding artist singer</strong>, she performs near you in Waghodia, Vadodara, and worldwide for <strong>weddings, Sangeet, Lagna Geet, corporate events, live concerts, and traditional Garba</strong>.
                         Having contributed to album recordings associated with <strong>Yash Raj Audio</strong>, Himali continues to create unforgettable musical experiences for audiences across India and beyond
                     </p>
-                    <Link href="/about" className="inline-flex items-center gap-2 text-gold border-b border-gold pb-1 hover:text-white hover:border-white transition-all uppercase tracking-widest text-sm font-bold">
-                        Read Full Biography <ArrowRight size={16} />
-                    </Link>
+                    <div className="flex flex-wrap items-center justify-center gap-6">
+                        <Link href="/about" className="inline-flex items-center gap-2 text-gold border-b border-gold pb-1 hover:text-white hover:border-white transition-all uppercase tracking-widest text-sm font-bold">
+                            Read Full Biography <ArrowRight size={16} />
+                        </Link>
+                        <Link href="/wedding-singer-vadodara" className="inline-flex items-center gap-2 text-white/80 border-b border-white/30 pb-1 hover:text-gold hover:border-gold transition-all uppercase tracking-widest text-xs font-semibold">
+                            Wedding Singer &amp; Musician in Vadodara <ArrowRight size={14} />
+                        </Link>
+                        <Link href="/gallery/navratri" className="inline-flex items-center gap-2 text-white/80 border-b border-white/30 pb-1 hover:text-gold hover:border-gold transition-all uppercase tracking-widest text-xs font-semibold">
+                            Garba Singer in Vadodara <ArrowRight size={14} />
+                        </Link>
+                    </div>
                 </section>
 
                 <YoutubeCinematicGallery />

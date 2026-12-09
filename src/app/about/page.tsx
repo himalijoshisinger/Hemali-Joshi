@@ -129,6 +129,13 @@ export default function AboutPage() {
                     award: AWARDS.map((a) => `${a.title} - ${a.org} (${a.year})`),
                 },
             },
+            ...TESTIMONIALS.map((t) => ({
+                "@type": "Review",
+                itemReviewed: { "@id": `${SITE_URL}/#localbusiness` },
+                author: { "@type": "Person", name: t.name },
+                reviewBody: t.text,
+                reviewRating: { "@type": "Rating", ratingValue: "5", bestRating: "5" },
+            })),
         ],
     };
 

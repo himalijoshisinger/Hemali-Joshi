@@ -31,6 +31,8 @@ export default function StructuredData() {
                     "Affordable Music Singer Vadodara",
                     "Best Wedding Singer in Vadodara",
                     "Wedding Organiser Singer Gujarat",
+                    "Lagan Sangeet Singer Vadodara",
+                    "Corporate Event Singer Vadodara",
                     "Wedding Concert Singer",
                     "Top Singer Artist",
                     "Musician Top Singer Artist",
@@ -87,6 +89,8 @@ export default function StructuredData() {
                     "Indian Music",
                     "Garba Events",
                     "Lagna Geet & Traditional Gujarati Wedding Songs",
+                    "Lagan Sangeet & Wedding Sangeet Performances",
+                    "Corporate Event Singer & Live Gala Shows",
                     "Bollywood Soundtrack",
                     "Live Orchestra & Instrumental Performances",
                     "Live Sound Equipment & Stage Setup",
@@ -158,7 +162,7 @@ export default function StructuredData() {
                 "@type": "Service",
                 "@id": `${SITE_URL}/#wedding-singer-service`,
                 "name": "Wedding Singer & Live Wedding Concert Performer in Vadodara & Gujarat",
-                "serviceType": "Wedding Singer, Sangeet Singer, Wedding Organizer Live Music & Wedding Concert Performer",
+                "serviceType": "Wedding Singer, Lagan Sangeet, Sangeet Singer, Corporate Event Singer, Wedding Organizer Live Music & Wedding Concert Performer",
                 "provider": { "@id": `${SITE_URL}/#artist` },
                 "description": "Book the best wedding singer, wedding musician, and best music artist in Vadodara and Gujarat for luxury weddings, Sangeet nights, Mehndi, Haldi, wedding Garba, wedding receptions, and wedding organizer concerts with affordable music singer packages near you.",
                 "areaServed": [
@@ -176,7 +180,7 @@ export default function StructuredData() {
                             "@type": "Offer",
                             "itemOffered": {
                                 "@type": "Service",
-                                "name": "Wedding Singer in Vadodara & Gujarat (Sangeet, Lagna Geet, Reception & Garba)",
+                                "name": "Wedding Singer in Vadodara & Gujarat (Lagan Sangeet, Lagna Geet, Reception, Corporate Events & Garba)",
                             },
                         },
                         {

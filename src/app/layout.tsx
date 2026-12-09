@@ -58,7 +58,8 @@ export const metadata: Metadata = {
     "Best Wedding Singer in Gujarat", "Wedding Organiser Singer", "Wedding Concert Singer Gujarat",
     "Affordable Singer", "Affordable Singer in Vadodara", "Top Singer Artist",
     "Musician Top Singer Artist", "Top 5 Singer in Gujarat", "Professional Live Performer in Vadodara",
-    "Event Singer in Gujarat", "Playback Singer in India", "Garba Singer in Vadodara",
+    "Event Singer in Gujarat", "Corporate Event Singer Vadodara", "Corporate Event Performer Gujarat",
+    "Lagan Sangeet", "Lagan Sangeet Singer Vadodara", "Playback Singer in India", "Garba Singer in Vadodara",
     "Wedding Singer in India", "International Booking Singer from India"
   ],
   authors: [{ name: "Himali Joshi" }],

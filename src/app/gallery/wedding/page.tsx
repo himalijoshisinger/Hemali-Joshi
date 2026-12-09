@@ -21,6 +21,9 @@ export const metadata: Metadata = buildPageMetadata({
         "Wedding artist singer",
         "Best wedding singer in gujarat",
         "Lagna Geet singer Vadodara",
+        "Lagan Sangeet",
+        "Lagan Sangeet singer Vadodara",
+        "Corporate event singer Vadodara",
         "Wedding orchestra Vadodara",
         "Wedding organiser singer",
     ],
@@ -137,7 +140,7 @@ export default function WeddingGalleryPage() {
                         Book the <span className="text-gold italic">Best Music Artist</span> &amp; <span className="text-gold italic">Wedding Musician</span> in Vadodara
                     </h2>
                     <p className="text-gray-300 text-sm md:text-base leading-relaxed">
-                        Looking for a <strong>wedding singer near me</strong> or a <strong>Garba singer in Vadodara</strong>? From soulful Bollywood melodies for your <strong>Sangeet &amp; Haldi</strong> to traditional <strong>Lagna Geet</strong>, energetic <strong>wedding Garba nights</strong>, and full-band <strong>live wedding concerts &amp; orchestra</strong> with complete sound equipment support, <strong>best singer in Vadodara</strong> Himali Joshi (<strong>Himali Joshi&apos;s Musical Band</strong>, Waghodia Rd, Vadodara) brings a tailored musical experience near you across Vadodara, Ahmedabad, Surat, Rajkot, and destination venues worldwide.
+                        Looking for a <strong>wedding singer near me</strong> or a <strong>Garba singer in Vadodara</strong>? From soulful Bollywood melodies for your <strong>Lagan Sangeet, Sangeet &amp; Haldi</strong> to traditional <strong>Lagna Geet</strong>, energetic <strong>wedding Garba nights</strong>, <strong>corporate event</strong> galas, and full-band <strong>live wedding concerts &amp; orchestra</strong> with complete sound equipment support, <strong>best singer in Vadodara</strong> Himali Joshi (<strong>Himali Joshi&apos;s Musical Band</strong>, Waghodia Rd, Vadodara) brings a tailored musical experience near you across Vadodara, Ahmedabad, Surat, Rajkot, and destination venues worldwide.
                     </p>
                     <div className="grid grid-cols-1 md:grid-cols-3 gap-4 pt-2 text-left text-xs md:text-sm text-gray-300">
                         <div className="rounded-xl border border-white/10 bg-black/50 p-4">

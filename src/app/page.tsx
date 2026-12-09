@@ -20,6 +20,9 @@ export const metadata: Metadata = {
     "Top singer artist",
     "Musician top singer artist",
     "Garba Singer Vadodara",
+    "Lagan Sangeet",
+    "Lagan Sangeet Singer Vadodara",
+    "Corporate Event Singer Vadodara",
     "Event Singer in Gujarat",
   ],
   alternates: {

@@ -38,6 +38,9 @@ export const metadata: Metadata = buildPageMetadata({
     "wedding musician",
     "wedding artist singer",
     "best singer in vadodara",
+    "Lagan Sangeet",
+    "Lagan Sangeet singer Vadodara",
+    "Corporate event singer Vadodara",
     "Himali Joshi's Musical Band",
   ],
 });
@@ -85,7 +88,7 @@ export default function WeddingSingerVadodaraPage() {
           Searching for a <strong>wedding singer near me</strong> or an <strong>affordable music singer in Vadodara</strong>?{" "}
           <strong>Himali Joshi</strong> (<strong>Himali Joshi&apos;s Musical Band</strong>) is widely trusted as the{" "}
           <strong>best singer in Vadodara</strong>, a versatile <strong>wedding musician</strong>, and a premier{" "}
-          <strong>wedding artist singer</strong> for unforgettable Sangeet nights, wedding Garba celebrations, receptions, and live concerts across Vadodara and Gujarat.
+          <strong>wedding artist singer</strong> for unforgettable <strong>Lagan Sangeet</strong> nights, wedding Garba celebrations, receptions, <strong>corporate events</strong>, and live concerts across Vadodara and Gujarat.
         </p>
 
         <div className="flex flex-wrap justify-center gap-4 mb-16">

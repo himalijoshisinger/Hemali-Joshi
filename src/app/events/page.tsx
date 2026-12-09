@@ -4,11 +4,15 @@ import JsonLd from "@/components/JsonLd";
 import { buildBreadcrumbSchema, buildPageMetadata, SITE_URL } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-    title: "Garba Singer, Wedding Musician & Live Event Artist in Vadodara",
-    description: "Watch live performances by Himali Joshi — Garba singer in Vadodara, wedding singer near you, wedding musician, and best music artist in Vadodara for weddings, Sangeet, Garba & live concerts.",
+    title: "Garba Singer, Lagan Sangeet & Corporate Event Singer in Vadodara",
+    description: "Watch live performances by Himali Joshi — Garba singer in Vadodara, Lagan Sangeet singer, corporate event performer, wedding musician, and best music artist in Vadodara & Gujarat.",
     path: "/events",
     keywords: [
         "Garba singer in vadodara",
+        "Lagan Sangeet",
+        "Lagan Sangeet singer Vadodara",
+        "Corporate event singer Vadodara",
+        "Corporate event performer Gujarat",
         "Wedding singer near me",
         "Best music artist in vadodara",
         "Wedding musician",

@@ -199,6 +199,32 @@ export default function VideosContent() {
                         ))}
                     </div>
                 </div>
+
+                {/* Corporate Event & Wedding Artist Singer SEO Section */}
+                <div className="pt-12">
+                    <div className="max-w-5xl mx-auto rounded-3xl border border-white/10 bg-[#0a0a0a] p-8 md:p-12 text-center space-y-6">
+                        <h2 className="font-serif text-2xl md:text-4xl text-white">
+                            Corporate Event Singer &amp; <span className="text-gold italic">Wedding Artist Singer</span> in Vadodara
+                        </h2>
+                        <p className="text-gray-300 text-sm md:text-base max-w-3xl mx-auto leading-relaxed">
+                            Looking for a seasoned <strong>corporate event singer in Vadodara</strong> or a versatile <strong>wedding artist singer</strong> across Gujarat and India? <strong>Himali Joshi</strong> (<strong>Himali Joshi&apos;s Musical Band</strong>) delivers high-energy Bollywood, Sufi, acoustic, and Garba live concerts for corporate annual galas, dealer meets, award nights, and luxury Lagan Sangeet &amp; wedding celebrations.
+                        </p>
+                        <div className="flex flex-wrap justify-center gap-4 pt-2">
+                            <a
+                                href="/contact#contact"
+                                className="px-8 py-3 bg-gradient-to-r from-gold to-amber text-black rounded-full font-bold uppercase tracking-wider text-xs md:text-sm hover:brightness-110 transition-all"
+                            >
+                                Book for Corporate or Wedding Event
+                            </a>
+                            <a
+                                href="/wedding-singer-vadodara"
+                                className="px-8 py-3 border border-gold/40 text-gold rounded-full font-semibold uppercase tracking-wider text-xs md:text-sm hover:bg-gold/10 transition-all"
+                            >
+                                Vadodara Wedding Singer Packages
+                            </a>
+                        </div>
+                    </div>
+                </div>
             </section>
 
             <AnimatePresence>

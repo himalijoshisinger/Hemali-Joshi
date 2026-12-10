@@ -114,9 +114,9 @@ export default function WeddingSingerVadodaraPage() {
             </p>
           </div>
           <div className="rounded-2xl border border-white/10 bg-[#0a0a0a] p-6">
-            <h2 className="font-serif text-2xl text-gold mb-3">Wedding Musician &amp; Concert Band</h2>
+            <h2 className="font-serif text-2xl text-gold mb-3">Wedding Artist Singer &amp; Concert Band</h2>
             <p className="text-gray-300 text-sm leading-relaxed">
-              Complete live sound, customized wedding setlists, and seamless coordination with wedding organizers across Waghodia, Alkapuri, Gotri, Akota, Ahmedabad, and Surat.
+              Experienced <strong>wedding artist singer</strong> and <strong>wedding musician</strong> team with full live sound and coordination for wedding organizers across Waghodia, Alkapuri, Gotri, Akota, Ahmedabad, and Surat.
             </p>
           </div>
           <div className="rounded-2xl border border-white/10 bg-[#0a0a0a] p-6">

@@ -34,7 +34,7 @@ const SITEMAP_ROUTES: Array<{
     { path: "/about", changeFrequency: "monthly", priority: 0.9 },
     { path: "/music", changeFrequency: "weekly", priority: 0.9 },
     { path: "/tours", changeFrequency: "weekly", priority: 0.9 },
-    { path: "/events", changeFrequency: "weekly", priority: 0.85 },
+    { path: "/events", changeFrequency: "weekly", priority: 0.9 },
     { path: "/himalis-buzz", changeFrequency: "weekly", priority: 0.7 },
     { path: "/gallery", changeFrequency: "monthly", priority: 0.7 },
     {

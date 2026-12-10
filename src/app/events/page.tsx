@@ -4,22 +4,22 @@ import JsonLd from "@/components/JsonLd";
 import { buildBreadcrumbSchema, buildPageMetadata, SITE_URL } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-    title: "Garba Singer, Lagan Sangeet & Corporate Event Singer in Vadodara",
-    description: "Watch live performances by Himali Joshi — Garba singer in Vadodara, Lagan Sangeet singer, corporate event performer, wedding musician, and best music artist in Vadodara & Gujarat.",
+    title: "Corporate Event Singer & Wedding Artist Singer in Vadodara | Garba & Lagan Sangeet",
+    description: "Book Himali Joshi — top corporate event singer in Vadodara, wedding artist singer, Garba singer, and Lagan Sangeet performer in Gujarat for corporate galas, weddings, and live concerts.",
     path: "/events",
     keywords: [
+        "Corporate event singer vadodara",
+        "Corporate event singer in vadodara",
+        "Corporate event performer Gujarat",
+        "Wedding artist singer",
         "Garba singer in vadodara",
         "Lagan Sangeet",
         "Lagan Sangeet singer Vadodara",
-        "Corporate event singer Vadodara",
-        "Corporate event performer Gujarat",
         "Wedding singer near me",
         "Best music artist in vadodara",
         "Wedding musician",
         "Wedding singer in Vadodara",
-        "Best wedding singer in Gujarat",
         "Wedding concert singer",
-        "Wedding organiser singer",
         "Event Singer in Gujarat",
     ],
 });
@@ -30,8 +30,23 @@ export default function EventsPage() {
         "@graph": [
             buildBreadcrumbSchema([
                 { name: "Home", path: "/" },
-                { name: "Live Events & Wedding Concerts", path: "/events" },
+                { name: "Corporate Events & Wedding Concerts", path: "/events" },
             ]),
+            {
+                "@type": "Service",
+                "@id": `${SITE_URL}/events#corporate-event-service`,
+                name: "Corporate Event Singer & Wedding Artist Singer in Vadodara & Gujarat",
+                serviceType: "Corporate Event Singer, Wedding Artist Singer, Lagan Sangeet & Live Concert Performer",
+                provider: { "@id": `${SITE_URL}/#localbusiness` },
+                description: "Hire corporate event singer and wedding artist singer Himali Joshi in Vadodara and Gujarat for corporate galas, annual nights, dealer meets, and live wedding concerts.",
+                areaServed: [
+                    { "@type": "City", name: "Vadodara" },
+                    { "@type": "City", name: "Ahmedabad" },
+                    { "@type": "City", name: "Surat" },
+                    { "@type": "State", "name": "Gujarat" },
+                    { "@type": "Country", "name": "India" },
+                ],
+            },
             {
                 "@type": "VideoObject",
                 name: "Wedding Vibes - Live Wedding Singer Performance by Himali Joshi",

@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import MusicContent from "./MusicContent";
 import JsonLd from "@/components/JsonLd";
-import { buildBreadcrumbSchema, buildPageMetadata } from "@/utils/seo";
+import { buildBreadcrumbSchema, buildPageMetadata, SITE_URL } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
     title: "Best Music Artist in Vadodara | Garba Singer & Wedding Musician",
@@ -12,6 +12,7 @@ export const metadata: Metadata = buildPageMetadata({
         "Best music artist",
         "Garba singer in vadodara",
         "Wedding musician",
+        "Wedding artist singer",
         "Playback Singer in India",
         "Music Creator",
         "Devotional Singer",
@@ -23,10 +24,20 @@ export const metadata: Metadata = buildPageMetadata({
 export default function MusicPage() {
     const schema = {
         "@context": "https://schema.org",
-        ...buildBreadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "Music", path: "/music" },
-        ]),
+        "@graph": [
+            buildBreadcrumbSchema([
+                { name: "Home", path: "/" },
+                { name: "Music", path: "/music" },
+            ]),
+            {
+                "@type": "CollectionPage",
+                "@id": `${SITE_URL}/music#discography`,
+                name: "Himali Joshi Music Discography — Best Music Artist & Garba Singer in Vadodara",
+                url: `${SITE_URL}/music`,
+                about: { "@id": `${SITE_URL}/#artist` },
+                description: "Original albums, Garba, Dakla, devotional bhajans, and Bollywood covers by Vadodara music artist Himali Joshi.",
+            },
+        ],
     };
 
     return (

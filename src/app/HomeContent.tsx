@@ -8,6 +8,26 @@ import Hero from "@/components/Hero";
 import MusicPlatforms from "@/components/MusicPlatforms";
 import SponsorsSection from "@/components/SponsorsSection";
 import Footer from "@/components/Footer";
+import FaqSection from "@/components/FaqSection";
+
+const HOME_FAQS = [
+    {
+        question: "Who is the best singer, wedding artist singer, and music artist in Vadodara?",
+        answer: "Himali Joshi (Himali Joshi's Musical Band, Waghodia, Vadodara) is widely recognized as one of the best singers, wedding artist singers, and music artists in Vadodara & Gujarat, performing live Bollywood, Sufi, Garba, Lagna Geet, and Lagan Sangeet concerts.",
+    },
+    {
+        question: "Can we book Himali Joshi as a corporate event singer in Vadodara & Gujarat?",
+        answer: "Yes. Himali Joshi performs at corporate annual galas, dealer meets, product launches, and award nights across Vadodara, Ahmedabad, Surat, and India with full live orchestra and sound equipment coordination.",
+    },
+    {
+        question: "Does Himali Joshi perform for Lagan Sangeet, wedding Garba, and weddings near me in Vadodara?",
+        answer: "Yes. Serving Waghodia, Alkapuri, Gotri, Akota, Manjalpur, and destination venues worldwide, she offers affordable music singer and wedding musician packages for Lagan Sangeet, Haldi, Mehndi, Garba, and wedding receptions.",
+    },
+    {
+        question: "How can I check booking availability for Himali Joshi's Musical Band?",
+        answer: "Call +91 6359012805 (Mon–Sat, 10am–7pm), email inquiry.himalijoshi@gmail.com, or submit your event details on the Contact page for a quote within 24 hours.",
+    },
+];
 
 const CinematicVideoCarousel = dynamic(() => import("@/components/CinematicVideoCarousel"), { ssr: false });
 const ConcertMap = dynamic(() => import("@/components/ConcertMap"), { ssr: false });
@@ -108,6 +128,13 @@ export default function HomeContent() {
                         </div>
                     </Link>
                 </section>
+
+                <FaqSection
+                    id="home-faq-schema"
+                    headingPrefix="Frequently Asked"
+                    headingAccent="Questions"
+                    items={HOME_FAQS}
+                />
 
                 <Footer />
             </div>

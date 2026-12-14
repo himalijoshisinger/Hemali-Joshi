@@ -78,7 +78,10 @@ export default function StructuredData() {
                 "jobTitle": [
                     "Playback Singer",
                     "Wedding Singer",
+                    "Wedding Artist Singer",
+                    "Wedding Musician",
                     "Garba Singer",
+                    "Corporate Event Singer",
                     "Voice Artist",
                     "Live Performer",
                 ],

@@ -113,7 +113,7 @@ export default function WeddingGalleryPage() {
                     </h1>
                     <div className="h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent" />
                     <p className="mt-6 max-w-2xl text-sm md:text-base text-gray-300 leading-relaxed">
-                        Celebrate your Sangeet, Garba, Lagna Geet, or reception with the <strong className="text-white">best singer &amp; music artist in Vadodara</strong> — an experienced <strong className="text-white">wedding musician</strong> and <strong className="text-white">affordable music singer</strong> available near you across Vadodara &amp; Gujarat.
+                        Celebrate your Sangeet, Garba, Lagna Geet, or reception with the <strong className="text-white">best singer &amp; music artist in Vadodara</strong> — an experienced <strong className="text-white">wedding artist singer</strong>, <strong className="text-white">wedding musician</strong>, and <strong className="text-white">affordable music singer</strong> available near you across Vadodara &amp; Gujarat.
                     </p>
                 </div>
 

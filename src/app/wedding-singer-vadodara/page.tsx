@@ -92,9 +92,15 @@ export default function WeddingSingerVadodaraPage() {
         </p>
 
         <div className="flex flex-wrap justify-center gap-4 mb-16">
+          <a
+            href="tel:+916359012805"
+            className="px-8 py-4 bg-gradient-to-r from-gold to-amber text-black rounded-full font-bold uppercase tracking-wider text-sm hover:brightness-110 transition-all"
+          >
+            Call +91 63590 12805
+          </a>
           <Link
             href="/contact#contact"
-            className="px-8 py-4 bg-gradient-to-r from-gold to-amber text-black rounded-full font-bold uppercase tracking-wider text-sm hover:brightness-110 transition-all"
+            className="px-8 py-4 border border-gold/50 text-gold rounded-full font-semibold uppercase tracking-wider text-sm hover:bg-gold/10 transition-all"
           >
             Book Wedding Singer Now
           </Link>

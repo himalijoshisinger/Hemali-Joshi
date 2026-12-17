@@ -1,31 +1,64 @@
 import type { Metadata } from "next";
 import Footer from "@/components/Footer";
+import JsonLd from "@/components/JsonLd";
 import Image from "next/image";
 import Link from "next/link";
-import { buildPageMetadata } from "@/utils/seo";
+import { buildBreadcrumbSchema, buildPageMetadata, SITE_URL } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-    title: "Live Concerts | Himali Joshi",
-    description: "Experience the high energy and magical moments of Himali Joshi's live concerts.",
+    title: "Live Concerts & Corporate Event Singer in Vadodara | Himali Joshi",
+    description: "Explore live concert photos of Himali Joshi (Himali Joshi's Musical Band) — best singer, corporate event singer, and live wedding concert performer in Vadodara & Gujarat.",
     path: "/gallery/concerts",
+    keywords: [
+        "Live concerts Vadodara",
+        "Corporate event singer vadodara",
+        "Best singer in vadodara",
+        "Vadodara singer",
+        "Wedding concert singer Gujarat",
+        "Live band orchestra Vadodara",
+    ],
 });
 
 const concertImages = [
-    "/Concert/con 1.jpeg",
-    "/Concert/con 2.jpeg",
-    "/Concert/con 3.jpeg",
-    "/Concert/con 4.jpeg",
-    "/Concert/con 5.jpeg",
-    "/Concert/con 6.jpeg",
-    "/Concert/con 7.jpeg",
-    "/Concert/con 8.jpeg",
-    "/Concert/con 9.jpeg",
-    "/Concert/con 10.jpeg"
+    { src: "/Concert/con 1.jpeg", alt: "Live concert performance in Vadodara by best singer Himali Joshi" },
+    { src: "/Concert/con 2.jpeg", alt: "Corporate event singer Himali Joshi performing live on stage in Gujarat" },
+    { src: "/Concert/con 3.jpeg", alt: "Himali Joshi's Musical Band live orchestra concert night in Vadodara" },
+    { src: "/Concert/con 4.jpeg", alt: "Bollywood and Sufi live concert by Vadodara singer Himali Joshi" },
+    { src: "/Concert/con 5.jpeg", alt: "Grand cultural festival live concert stage performance in Gujarat" },
+    { src: "/Concert/con 6.jpeg", alt: "Live wedding concert and corporate gala performance by Himali Joshi" },
+    { src: "/Concert/con 7.jpeg", alt: "Audience cheering during live musical concert in Vadodara Gujarat" },
+    { src: "/Concert/con 8.jpeg", alt: "Top female singer in Vadodara performing live on stage with full band" },
+    { src: "/Concert/con 9.jpeg", alt: "High-energy live concert highlight by Himali Joshi's Musical Band" },
+    { src: "/Concert/con 10.jpeg", alt: "Musical evening and live concert performance in Vadodara by Himali Joshi" },
 ];
 
 export default function ConcertsGalleryPage() {
+    const concertsSchema = {
+        "@context": "https://schema.org",
+        "@graph": [
+            buildBreadcrumbSchema([
+                { name: "Home", path: "/" },
+                { name: "Gallery", path: "/gallery" },
+                { name: "Live Concerts", path: "/gallery/concerts" },
+            ]),
+            {
+                "@type": "ImageGallery",
+                "@id": `${SITE_URL}/gallery/concerts#gallery`,
+                name: "Live Concerts & Corporate Event Performances by Himali Joshi",
+                url: `${SITE_URL}/gallery/concerts`,
+                about: { "@id": `${SITE_URL}/#artist` },
+                associatedMedia: concertImages.map((img) => ({
+                    "@type": "ImageObject",
+                    contentUrl: `${SITE_URL}${encodeURI(img.src)}`,
+                    description: img.alt,
+                })),
+            },
+        ],
+    };
+
     return (
         <main className="bg-black min-h-screen text-white pt-32 pb-0">
+            <JsonLd id="concerts-gallery-schema" data={concertsSchema} />
             <div className="w-full px-4 md:px-8 max-w-[1600px] mx-auto">
                 {/* Header Section */}
                 <div className="mb-16 text-center relative flex flex-col items-center">
@@ -33,20 +66,23 @@ export default function ConcertsGalleryPage() {
                         <span className="group-hover:-translate-x-1 transition-transform">←</span>
                         <span className="hidden md:inline tracking-widest text-sm font-bold uppercase">Back to Hub</span>
                     </Link>
-                    
+
                     <h1 className="font-serif text-4xl md:text-6xl mb-6 tracking-tighter uppercase">
                         LIVE <span className="text-gold italic ml-4 font-allura normal-case tracking-normal">Concerts</span>
                     </h1>
                     <div className="h-px w-24 bg-gradient-to-r from-transparent via-gold to-transparent" />
+                    <p className="mt-6 max-w-2xl text-sm md:text-base text-gray-300 leading-relaxed">
+                        Highlights from live concerts, corporate annual galas, and musical nights led by <strong className="text-white">Vadodara singer</strong> Himali Joshi and her full live orchestra across Gujarat, India, and internationally.
+                    </p>
                 </div>
-                
+
                 {/* Pure CSS Masonry Grid */}
-                <div className="columns-1 sm:columns-2 md:columns-3 gap-6 mb-32">
-                    {concertImages.map((src, index) => (
+                <div className="columns-1 sm:columns-2 md:columns-3 gap-6 mb-20">
+                    {concertImages.map((item, index) => (
                         <div key={index} className="inline-block w-full break-inside-avoid relative group rounded-2xl overflow-hidden bg-white/5 border border-white/10 shadow-2xl cursor-pointer mb-6">
                             <Image
-                                src={src}
-                                alt={`Live Concert by Himali Joshi - ${index + 1}`}
+                                src={item.src}
+                                alt={item.alt}
                                 width={800}
                                 height={1200}
                                 unoptimized
@@ -56,8 +92,31 @@ export default function ConcertsGalleryPage() {
                         </div>
                     ))}
                 </div>
+
+                <section className="max-w-4xl mx-auto mb-24 rounded-3xl border border-white/10 bg-[#0a0a0a] p-8 md:p-12 text-center space-y-6">
+                    <h2 className="font-serif text-2xl md:text-4xl text-white">
+                        Book <span className="text-gold italic">Live Concerts</span> &amp; Corporate Events in Vadodara
+                    </h2>
+                    <p className="text-gray-300 text-sm md:text-base leading-relaxed">
+                        Looking for a <strong>corporate event singer in Vadodara</strong> or a full-band <strong>live concert</strong> performer? Connect with <strong>Himali Joshi&apos;s Musical Band</strong> for tailored Bollywood, Sufi, and Garba concert setups.
+                    </p>
+                    <div className="flex flex-wrap justify-center gap-4">
+                        <a
+                            href="tel:+916359012805"
+                            className="px-8 py-3 bg-gradient-to-r from-gold to-amber text-black rounded-full font-bold uppercase tracking-wider text-xs md:text-sm hover:brightness-110 transition-all"
+                        >
+                            Call +91 63590 12805
+                        </a>
+                        <Link
+                            href="/contact#contact"
+                            className="px-8 py-3 border border-gold/40 text-gold rounded-full font-semibold uppercase tracking-wider text-xs md:text-sm hover:bg-gold/10 transition-all"
+                        >
+                            Inquire Now
+                        </Link>
+                    </div>
+                </section>
             </div>
-            
+
             <Footer />
         </main>
     );

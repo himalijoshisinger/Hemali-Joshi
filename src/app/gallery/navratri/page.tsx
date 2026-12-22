@@ -47,6 +47,10 @@ const NAVRATRI_FAQS = [
         question: "How do event organizers book a Garba night in Vadodara or Gujarat?",
         answer: "Event organizers and families can check Navratri or wedding Garba booking availability by calling +91 6359012805, emailing inquiry.himalijoshi@gmail.com, or submitting the Contact page booking form.",
     },
+    {
+        question: "What Garba, Dakla, and Gujarati folk repertoire does Himali Joshi perform in Vadodara?",
+        answer: "Known for Chotila Dakla, 3 Taali Nonstop Garba, He Maa No Garbo, traditional Mataji Garba, Lagna Geet, and high-energy Dandiya Nights, Himali Joshi's Musical Band performs with full live orchestra and sound equipment across Vadodara and Gujarat.",
+    },
 ];
 
 export default function NavratriGalleryPage() {

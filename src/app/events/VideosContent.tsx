@@ -6,6 +6,22 @@ import { Play, Info, Volume2, VolumeX, X } from "lucide-react";
 import { getDevicePower } from "@/utils/devicePower";
 import { useEffect } from "react";
 import Footer from "@/components/Footer";
+import FaqSection from "@/components/FaqSection";
+
+const EVENTS_FAQS = [
+    {
+        question: "How do I book Himali Joshi as a corporate event singer in Vadodara & Gujarat?",
+        answer: "You can book Himali Joshi (Himali Joshi's Musical Band) for corporate annual galas, dealer meets, product launches, and award nights in Vadodara, Ahmedabad, Surat, and across India by calling +91 6359012805, emailing inquiry.himalijoshi@gmail.com, or submitting the Contact page booking form.",
+    },
+    {
+        question: "Does Himali Joshi perform as a wedding artist singer for Lagan Sangeet and receptions?",
+        answer: "Yes. As an experienced wedding artist singer and wedding musician in Vadodara, Himali Joshi performs live Bollywood, Sufi, Garba, and Lagna Geet sets tailored for Lagan Sangeet nights, Haldi, Mehndi, receptions, and full-band wedding concerts.",
+    },
+    {
+        question: "Do corporate and wedding event packages include a live orchestra and sound setup?",
+        answer: "Yes. Flexible packages are available from solo acoustic sets to full live-band orchestra concerts with complete stage audio and sound equipment coordination.",
+    },
+];
 
 export default function VideosContent() {
     const [selectedVideo, setSelectedVideo] = useState<string | null>(null);
@@ -227,6 +243,13 @@ export default function VideosContent() {
                 </div>
             </section>
 
+            <FaqSection
+                id="events-faq-schema"
+                headingPrefix="Events &amp; Corporate"
+                headingAccent="FAQs"
+                items={EVENTS_FAQS}
+            />
+
             <AnimatePresence>
                 {selectedVideo && (
                     <motion.div
@@ -236,7 +259,7 @@ export default function VideosContent() {
                         className="fixed inset-0 z-[99999] bg-black flex items-center justify-center p-0"
                         onClick={() => setSelectedVideo(null)}
                     >
-                        <button 
+                        <button
                             onClick={(e) => { e.stopPropagation(); setSelectedVideo(null); }}
                             className="absolute top-[80px] right-4 md:top-6 md:right-6 text-white hover:text-red-500 transition-colors p-2 bg-black/80 rounded-full z-[9999] border border-white/30 shadow-2xl"
                         >

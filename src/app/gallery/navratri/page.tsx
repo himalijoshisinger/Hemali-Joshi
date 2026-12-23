@@ -17,8 +17,9 @@ export const metadata: Metadata = buildPageMetadata({
         "Navratri singer vadodara",
         "Wedding garba singer vadodara",
         "Gujarati folk singer vadodara",
+        "Gujarati singer in vadodara",
         "Dakla fame girl Himali Joshi",
-        "Lagna Geet singer Vadodara",
+        "Lagna Geet singer in vadodara",
     ],
 });
 
@@ -128,10 +129,10 @@ export default function NavratriGalleryPage() {
 
                 <section className="max-w-4xl mx-auto mb-16 rounded-3xl border border-white/10 bg-[#0a0a0a] p-8 md:p-12 text-center space-y-6">
                     <h2 className="font-serif text-2xl md:text-4xl text-white">
-                        Book a <span className="text-gold italic">Garba Singer</span> in Vadodara &amp; Gujarat
+                        Book a <span className="text-gold italic">Navratri, Garba &amp; Lagna Geet</span> Singer in Vadodara
                     </h2>
                     <p className="text-gray-300 text-sm md:text-base leading-relaxed">
-                        Renowned as the <strong>&ldquo;Dakla Fame Girl&rdquo;</strong>, <strong>Vadodara singer</strong> Himali Joshi brings electrifying traditional Garba, Mataji&apos;s devotional songs, and wedding Garba energy with a full live orchestra and sound setup for Navratri grounds, corporate celebrations, and family weddings.
+                        Renowned as the <strong>&ldquo;Dakla Fame Girl&rdquo;</strong>, <strong>Navratri singer in Vadodara</strong> and <strong>Gujarati singer</strong> Himali Joshi brings electrifying traditional Garba, <strong>Lagna Geet</strong>, Mataji&apos;s devotional songs, and wedding Garba energy with a full live orchestra and musical group for Navratri grounds, corporate celebrations, and family weddings.
                     </p>
                     <div>
                         <Link

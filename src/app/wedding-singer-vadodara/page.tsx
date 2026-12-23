@@ -22,6 +22,10 @@ const WEDDING_VADODARA_FAQS = [
     question: "How far in advance should wedding organizers book Himali Joshi in Vadodara?",
     answer: "Peak wedding and Navratri dates fill up quickly across Vadodara, Ahmedabad, and Surat. Call +91 6359012805 or submit an inquiry on the Contact page as soon as your venue and event date are finalized.",
   },
+  {
+    question: "Can we book a female singer, live band, or orchestra for a wedding in Vadodara?",
+    answer: "Yes. As a leading female singer in Vadodara and Gujarati singer, Himali Joshi performs with her musical group and full orchestra for wedding in Vadodara — covering Sangeet, Lagna Geet, Bhajan Sandhya, and Navratri Garba nights.",
+  },
 ];
 
 export const metadata: Metadata = buildPageMetadata({
@@ -40,6 +44,16 @@ export const metadata: Metadata = buildPageMetadata({
     "best singer in vadodara",
     "Lagan Sangeet",
     "Lagan Sangeet singer Vadodara",
+    "Sangeet singer in vadodara",
+    "Lagna Geet singer in vadodara",
+    "Female singer in vadodara",
+    "Gujarati singer in vadodara",
+    "Live band for wedding in vadodara",
+    "Orchestra for wedding in vadodara",
+    "Musical group in vadodara",
+    "Singer for wedding in vadodara",
+    "Bhajan singer in vadodara",
+    "Navratri singer in vadodara",
     "Corporate event singer Vadodara",
     "Himali Joshi's Musical Band",
   ],
@@ -57,7 +71,7 @@ export default function WeddingSingerVadodaraPage() {
         "@type": "Service",
         "@id": `${SITE_URL}/wedding-singer-vadodara#service`,
         name: "Wedding Singer, Wedding Musician & Best Music Artist in Vadodara",
-        serviceType: "Wedding Singer, Wedding Musician, Wedding Artist Singer & Live Music Concert",
+        serviceType: "Female Singer, Wedding Singer, Sangeet Singer, Lagna Geet Singer, Live Band for Wedding, Orchestra for Wedding & Musical Group in Vadodara",
         provider: { "@id": `${SITE_URL}/#localbusiness` },
         description: "Affordable music singer and best music artist in Vadodara for wedding Sangeet, Garba, receptions, and wedding organizer concerts near you in Vadodara & Gujarat.",
         areaServed: [
@@ -114,15 +128,15 @@ export default function WeddingSingerVadodaraPage() {
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left mb-12">
           <div className="rounded-2xl border border-white/10 bg-[#0a0a0a] p-6">
-            <h2 className="font-serif text-2xl text-gold mb-3">Best Music Artist in Vadodara</h2>
+            <h2 className="font-serif text-2xl text-gold mb-3">Female Singer &amp; Live Band in Vadodara</h2>
             <p className="text-gray-300 text-sm leading-relaxed">
-              From soulful Bollywood playback hits and Sufi melodies to energetic Gujarati Garba, experience live vocals backed by seasoned musicians near you in Vadodara.
+              Book a versatile <strong>female singer in Vadodara</strong> and <strong>Gujarati singer</strong> for Bollywood, Sufi, <strong>Lagna Geet</strong>, Bhajan Sandhya, and energetic Garba backed by a seasoned musical group.
             </p>
           </div>
           <div className="rounded-2xl border border-white/10 bg-[#0a0a0a] p-6">
-            <h2 className="font-serif text-2xl text-gold mb-3">Wedding Artist Singer &amp; Concert Band</h2>
+            <h2 className="font-serif text-2xl text-gold mb-3">Wedding Orchestra &amp; Musical Group</h2>
             <p className="text-gray-300 text-sm leading-relaxed">
-              Experienced <strong>wedding artist singer</strong> and <strong>wedding musician</strong> team with full live sound and coordination for wedding organizers across Waghodia, Alkapuri, Gotri, Akota, Ahmedabad, and Surat.
+              Complete <strong>live band for wedding in Vadodara</strong>, <strong>orchestra for wedding</strong>, and <strong>wedding artist singer</strong> coordination across Waghodia, Alkapuri, Gotri, Akota, Ahmedabad, and Surat.
             </p>
           </div>
           <div className="rounded-2xl border border-white/10 bg-[#0a0a0a] p-6">

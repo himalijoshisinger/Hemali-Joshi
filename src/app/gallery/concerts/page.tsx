@@ -15,6 +15,10 @@ export const metadata: Metadata = buildPageMetadata({
         "Best singer in vadodara",
         "Vadodara singer",
         "Wedding concert singer Gujarat",
+        "Live band for wedding in vadodara",
+        "Orchestra for wedding in vadodara",
+        "Musical group in vadodara",
+        "Bhajan singer in vadodara",
         "Live band orchestra Vadodara",
     ],
 });
@@ -95,10 +99,10 @@ export default function ConcertsGalleryPage() {
 
                 <section className="max-w-4xl mx-auto mb-24 rounded-3xl border border-white/10 bg-[#0a0a0a] p-8 md:p-12 text-center space-y-6">
                     <h2 className="font-serif text-2xl md:text-4xl text-white">
-                        Book <span className="text-gold italic">Live Concerts</span> &amp; Corporate Events in Vadodara
+                        Book <span className="text-gold italic">Live Band, Orchestra</span> &amp; Corporate Events in Vadodara
                     </h2>
                     <p className="text-gray-300 text-sm md:text-base leading-relaxed">
-                        Looking for a <strong>corporate event singer in Vadodara</strong> or a full-band <strong>live concert</strong> performer? Connect with <strong>Himali Joshi&apos;s Musical Band</strong> for tailored Bollywood, Sufi, and Garba concert setups.
+                        Looking for a <strong>live band for wedding in Vadodara</strong>, an <strong>orchestra for wedding in Vadodara</strong>, a <strong>musical group in Vadodara</strong>, or a <strong>corporate event singer</strong>? Connect with <strong>Himali Joshi&apos;s Musical Band</strong> for tailored Bollywood, Sufi, Bhajan Sandhya, and Garba concert setups.
                     </p>
                     <div className="flex flex-wrap justify-center gap-4">
                         <a

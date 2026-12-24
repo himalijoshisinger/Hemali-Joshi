@@ -16,11 +16,16 @@ export default function Hero() {
             setVideoSrc("/assets/hj2.mp4");
             return;
         }
-        // On mobile/low-power devices, defer video download so the LCP image & initial paint finish first on Slow 4G.
-        const timer = window.setTimeout(() => {
-            setVideoSrc("/assets/hj2_low.mp4");
-        }, 3500);
-        return () => window.clearTimeout(timer);
+        // On mobile/low-power devices, defer video download until after LCP or first user interaction.
+        const loadMobileVideo = () => setVideoSrc("/assets/hj2_low.mp4");
+        const timer = window.setTimeout(loadMobileVideo, 5500);
+        window.addEventListener("touchstart", loadMobileVideo, { once: true, passive: true });
+        window.addEventListener("scroll", loadMobileVideo, { once: true, passive: true });
+        return () => {
+            window.clearTimeout(timer);
+            window.removeEventListener("touchstart", loadMobileVideo);
+            window.removeEventListener("scroll", loadMobileVideo);
+        };
     }, []);
 
     return (
@@ -81,9 +86,8 @@ export default function Hero() {
             {/* Content */}
             <div className="relative z-20 flex min-h-[100dvh] flex-col items-center justify-center px-4 text-center pb-20 md:pb-0">
                 <motion.div
-                    initial={{ opacity: 0, y: 20 }}
+                    initial={{ opacity: 1, y: 0 }}
                     animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 0.5, delay: 0.1 }}
                     className="max-w-4xl flex flex-col items-center gap-1 md:gap-2"
                 >
                     {/* Interactive "Keyboard" Title - Fluid Typography */}

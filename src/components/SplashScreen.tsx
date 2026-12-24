@@ -7,10 +7,12 @@ export default function SplashScreen({ onFinish }: { onFinish: () => void }) {
     const [isVisible, setIsVisible] = useState(true);
 
     useEffect(() => {
+        const isMobile = typeof window !== "undefined" && window.innerWidth < 768;
+        const holdMs = isMobile ? 700 : 1800;
         const timer = setTimeout(() => {
             setIsVisible(false);
-            setTimeout(onFinish, 600); // Allow exit animation to finish
-        }, 2000); // Display for 2 seconds - faster access to content
+            setTimeout(onFinish, 350); // Allow exit animation to finish
+        }, holdMs);
 
         return () => clearTimeout(timer);
     }, [onFinish]);

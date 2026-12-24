@@ -102,7 +102,9 @@ export default function Navbar() {
 
                 {/* Mobile Menu Button */}
                 <button
-                    className="md:hidden text-white z-50"
+                    type="button"
+                    aria-label={isOpen ? "Close menu" : "Open menu"}
+                    className="md:hidden relative text-white hover:text-gold z-[70] p-1 transition-colors"
                     onClick={() => setIsOpen(!isOpen)}
                 >
                     {isOpen ? <X size={28} /> : <Menu size={28} />}
@@ -116,7 +118,7 @@ export default function Navbar() {
                             animate={{ opacity: 1, x: 0 }}
                             exit={{ opacity: 0, x: "100%" }}
                             transition={{ type: "spring", damping: 25, stiffness: 200 }}
-                            className="fixed inset-0 h-[100dvh] bg-black/98 backdrop-blur-2xl flex flex-col items-center justify-center gap-6 md:hidden z-[60] overscroll-none"
+                            className="fixed inset-0 h-[100dvh] bg-black/95 flex flex-col items-center justify-center gap-6 md:hidden z-[60] overscroll-none"
                         >
                             <div className="flex flex-col items-center gap-4">
                                 {navLinks.map((link, idx) => (

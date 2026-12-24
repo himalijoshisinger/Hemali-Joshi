@@ -121,7 +121,7 @@ export default function Footer() {
                                 placeholder="Updates & Show dates"
                                 className="bg-white/5 border border-white/10 rounded-lg px-4 py-2 text-sm w-full focus:outline-none focus:border-gold transition-colors backdrop-blur-sm"
                             />
-                            <button className="bg-white/10 px-4 py-2 rounded-lg hover:bg-gold hover:text-black transition-colors backdrop-blur-sm">
+                            <button aria-label="Subscribe" className="bg-white/10 px-4 py-2 rounded-lg hover:bg-gold hover:text-black transition-colors backdrop-blur-sm">
                                 →
                             </button>
                         </form>

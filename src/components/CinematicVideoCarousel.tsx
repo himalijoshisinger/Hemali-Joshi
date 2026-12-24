@@ -341,12 +341,14 @@ export default function CinematicVideoCarousel() {
                     {/* Navigation Buttons */}
                     <button
                         onClick={handlePrev}
+                        aria-label="Previous review"
                         className="absolute left-4 md:left-10 z-40 p-3 rounded-full bg-black/20 backdrop-blur-md border border-white/10 text-white hover:bg-gold hover:text-black hover:scale-110 transition-all font-bold group"
                     >
                         <ChevronLeft size={32} />
                     </button>
                     <button
                         onClick={handleNext}
+                        aria-label="Next review"
                         className="absolute right-4 md:right-10 z-40 p-3 rounded-full bg-black/20 backdrop-blur-md border border-white/10 text-white hover:bg-gold hover:text-black hover:scale-110 transition-all font-bold group"
                     >
                         <ChevronRight size={32} />
@@ -367,6 +369,7 @@ export default function CinematicVideoCarousel() {
                         {/* Close button */}
                         <button
                             onClick={() => setSelectedVideo(null)}
+                            aria-label="Close video"
                             className="absolute top-[80px] right-4 md:top-6 md:right-6 z-[9999] w-10 h-10 md:w-12 md:h-12 rounded-full bg-white/10 hover:bg-gold hover:text-black border border-white/20 text-white flex items-center justify-center text-xl transition-all shadow-[0_0_20px_rgba(0,0,0,0.8)]"
                         >
                             ✕

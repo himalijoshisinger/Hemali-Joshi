@@ -21,7 +21,7 @@ export default function SplashScreen({ onFinish }: { onFinish: () => void }) {
         <AnimatePresence>
             {isVisible && (
                 <motion.div
-                    className="fixed inset-0 z-[100] flex items-center justify-center bg-black overflow-hidden"
+                    className="fixed inset-0 z-[100] hidden md:flex items-center justify-center bg-black overflow-hidden"
                     exit={{ opacity: 0, scale: 1.05 }}
                     transition={{ duration: 0.6, ease: "easeInOut" }}
                 >

@@ -1,5 +1,6 @@
 "use client";
 import { useEffect, useState } from "react";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { ArrowRight, Play, Volume2, VolumeX } from "lucide-react";
 import Link from "next/link";
@@ -8,31 +9,49 @@ import { getDevicePower } from "@/utils/devicePower";
 
 export default function Hero() {
     const [isMuted, setIsMuted] = useState(true);
-    const [videoSrc, setVideoSrc] = useState("/assets/hj2.mp4");
+    const [videoSrc, setVideoSrc] = useState<string | null>(null);
 
     useEffect(() => {
-        if (getDevicePower() === "low") {
-            setVideoSrc("/assets/hj2_low.mp4");
+        if (getDevicePower() === "high") {
+            setVideoSrc("/assets/hj2.mp4");
+            return;
         }
+        // On mobile/low-power devices, defer video download so the LCP image & initial paint finish first on Slow 4G.
+        const timer = window.setTimeout(() => {
+            setVideoSrc("/assets/hj2_low.mp4");
+        }, 3500);
+        return () => window.clearTimeout(timer);
     }, []);
 
     return (
         <section className="relative h-screen w-full overflow-hidden">
             {/* Artistic Video Background - hj2.mp4 */}
             <div className="absolute inset-0 z-0 bg-black flex items-center justify-center">
-                <video
-                    key={videoSrc}
-                    autoPlay
-                    loop
-                    muted={isMuted}
-                    playsInline
-                    preload="metadata"
-                    poster="/assets/splash-full.jpg"
-                    className="w-full h-full object-cover md:object-contain pointer-events-none"
-                    style={{ WebkitTransform: "translateZ(0)", transform: "translateZ(0)", willChange: "transform, opacity" }}
-                >
-                    <source src={videoSrc} type="video/mp4" />
-                </video>
+                <Image
+                    src="/assets/splash-full.jpg"
+                    alt="Himali Joshi"
+                    fill
+                    priority
+                    fetchPriority="high"
+                    quality={75}
+                    sizes="100vw"
+                    className="object-cover md:object-contain pointer-events-none"
+                />
+                {videoSrc && (
+                    <video
+                        key={videoSrc}
+                        autoPlay
+                        loop
+                        muted={isMuted}
+                        playsInline
+                        preload="metadata"
+                        poster="/assets/splash-full.jpg"
+                        className="relative z-[1] w-full h-full object-cover md:object-contain pointer-events-none"
+                        style={{ WebkitTransform: "translateZ(0)", transform: "translateZ(0)" }}
+                    >
+                        <source src={videoSrc} type="video/mp4" />
+                    </video>
+                )}
 
                 {/* Lightweight dark scrim over hero video (avoids expensive per-frame full-screen backdrop-blur) */}
                 <div className="absolute inset-0 bg-black/25 pointer-events-none" />
@@ -62,9 +81,9 @@ export default function Hero() {
             {/* Content */}
             <div className="relative z-20 flex min-h-[100dvh] flex-col items-center justify-center px-4 text-center pb-20 md:pb-0">
                 <motion.div
-                    initial={{ opacity: 0, y: 30 }}
+                    initial={{ opacity: 0, y: 20 }}
                     animate={{ opacity: 1, y: 0 }}
-                    transition={{ duration: 1, delay: 0.5 }}
+                    transition={{ duration: 0.5, delay: 0.1 }}
                     className="max-w-4xl flex flex-col items-center gap-1 md:gap-2"
                 >
                     {/* Interactive "Keyboard" Title - Fluid Typography */}

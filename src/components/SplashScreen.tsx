@@ -20,8 +20,8 @@ export default function SplashScreen({ onFinish }: { onFinish: () => void }) {
             {isVisible && (
                 <motion.div
                     className="fixed inset-0 z-[100] flex items-center justify-center bg-black overflow-hidden"
-                    exit={{ opacity: 0, scale: 1.1, filter: "blur(20px)" }}
-                    transition={{ duration: 1, ease: "easeInOut" }}
+                    exit={{ opacity: 0, scale: 1.05 }}
+                    transition={{ duration: 0.6, ease: "easeInOut" }}
                 >
                     {/* Full Screen Image Background */}
                     <div className="absolute inset-0 z-0">
@@ -30,6 +30,8 @@ export default function SplashScreen({ onFinish }: { onFinish: () => void }) {
                             alt="Himali Joshi Live"
                             fill
                             priority
+                            fetchPriority="high"
+                            quality={75}
                             className="object-cover opacity-90"
                             sizes="100vw"
                         />

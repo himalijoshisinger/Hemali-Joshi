@@ -1,5 +1,6 @@
 "use client";
 import { useState, useEffect } from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { motion, AnimatePresence } from "framer-motion";
@@ -66,9 +67,12 @@ export default function Navbar() {
                         style={{ perspective: 1000 }}
                         className="relative"
                     >
-                        <img
+                        <Image
                             src="/assets/logo-gold.png"
                             alt="Himali Joshi Logo"
+                            width={56}
+                            height={56}
+                            priority
                             className="h-10 md:h-14 w-auto object-contain drop-shadow-md filter brightness-110 group-hover:brightness-125 transition-all"
                         />
                     </motion.div>

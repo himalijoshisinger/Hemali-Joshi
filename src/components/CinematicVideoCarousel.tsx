@@ -304,10 +304,17 @@ export default function CinematicVideoCarousel() {
     return (
         <section className="relative py-24 px-6 md:perspective-1000 overflow-hidden">
             {/* Section Specific Artistic Background */}
-            <div
-                className="absolute inset-0 z-0 bg-cover bg-center bg-no-repeat opacity-30 mix-blend-overlay"
-                style={{ backgroundImage: "url('/assets/carousel-bg-new.jpg')" }}
-            />
+            <div className="absolute inset-0 z-0 opacity-30 mix-blend-overlay">
+                <Image
+                    src="/assets/carousel-bg-new.jpg"
+                    alt=""
+                    fill
+                    loading="lazy"
+                    quality={70}
+                    sizes="100vw"
+                    className="object-cover"
+                />
+            </div>
             <div className="absolute inset-0 z-0 bg-gradient-to-t from-black via-transparent to-black" />
 
             <div className="container mx-auto max-w-6xl relative z-10">

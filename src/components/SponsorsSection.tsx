@@ -1,5 +1,6 @@
 "use client";
 import { motion } from "framer-motion";
+import Image from "next/image";
 import Link from "next/link";
 
 const SPONSORS = [
@@ -57,9 +58,14 @@ export default function SponsorsSection() {
                                 >
                                     <div className="absolute inset-0 bg-white/5 rounded-2xl transform rotate-3 group-hover:rotate-6 transition-transform duration-300 opacity-0 group-hover:opacity-100" />
                                     <div className="relative z-10 w-full h-full transition-all duration-500 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/30 bg-black/50 p-2">
-                                        <img
+                                        <Image
                                             src={sponsor.src}
                                             alt={sponsor.alt}
+                                            width={120}
+                                            height={120}
+                                            loading="lazy"
+                                            sizes="120px"
+                                            unoptimized={sponsor.src.endsWith(".svg")}
                                             className="w-full h-full object-contain"
                                         />
                                     </div>
@@ -82,9 +88,14 @@ export default function SponsorsSection() {
                             >
                                 <div className="absolute inset-0 bg-white/5 rounded-2xl transform rotate-3 group-hover:rotate-6 transition-transform duration-300 opacity-0 group-hover:opacity-100" />
                                 <div className="relative z-10 w-full h-full transition-all duration-500 rounded-xl overflow-hidden border border-white/10 group-hover:border-gold/30 bg-black/50 p-2">
-                                    <img
+                                    <Image
                                         src={sponsor.src}
                                         alt={sponsor.alt}
+                                        width={120}
+                                        height={120}
+                                        loading="lazy"
+                                        sizes="120px"
+                                        unoptimized={sponsor.src.endsWith(".svg")}
                                         className="w-full h-full object-contain"
                                     />
                                 </div>

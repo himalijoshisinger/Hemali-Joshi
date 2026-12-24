@@ -1,5 +1,6 @@
 "use client";
 import React from "react";
+import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Instagram, Youtube, Mail, ArrowUp, Facebook } from "lucide-react";
@@ -38,14 +39,23 @@ export default function Footer() {
         >
             {/* Artistic Parallax Background */}
             <motion.div
-                className="absolute inset-0 z-0 bg-cover bg-center opacity-70"
+                className="absolute inset-0 z-0 opacity-70"
                 style={{
-                    backgroundImage: "url('/assets/splash-full.jpg')",
                     x: moveX,
                     y: moveY,
                     scale: 1.1 // Slight scale to prevent whitespace on move
                 }}
-            />
+            >
+                <Image
+                    src="/assets/splash-full.jpg"
+                    alt=""
+                    fill
+                    loading="lazy"
+                    quality={70}
+                    sizes="100vw"
+                    className="object-cover"
+                />
+            </motion.div>
             {/* Gradient Overlay for Readability */}
             <div className="absolute inset-0 z-0 bg-gradient-to-t from-black via-black/80 to-black/60" />
 
@@ -125,7 +135,7 @@ export default function Footer() {
                         <p className="flex items-center gap-2">
                             Powered by -
                             <a href="https://www.tejaskpaisoftware.com/" target="_blank" rel="noopener noreferrer" className="flex items-center gap-2 hover:text-gold transition-colors font-semibold">
-                                <img src="/assets/tejaskp-logo.jpg" alt="Tejaskp AI Software" className="h-5 w-auto rounded-sm" />
+                                <Image src="/assets/tejaskp-logo.jpg" alt="Tejaskp AI Software" width={40} height={20} loading="lazy" className="h-5 w-auto rounded-sm" />
                                 TEJASKP AI SOFTWARE
                             </a>
                         </p>

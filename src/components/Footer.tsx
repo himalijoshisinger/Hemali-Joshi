@@ -48,7 +48,7 @@ export default function Footer() {
             >
                 <Image
                     src="/assets/splash-full.jpg"
-                    alt=""
+                    alt="Himali Joshi live concert backdrop"
                     fill
                     loading="lazy"
                     quality={70}

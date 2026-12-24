@@ -1,4 +1,3 @@
-import Script from "next/script";
 import { SITE_URL } from "@/utils/seo";
 
 export default function StructuredData() {
@@ -211,7 +210,7 @@ export default function StructuredData() {
     };
 
     return (
-        <Script
+        <script
             id="structured-data"
             type="application/ld+json"
             dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}

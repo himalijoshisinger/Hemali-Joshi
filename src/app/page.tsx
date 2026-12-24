@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import HomeContent from "./HomeContent";
 
 export const metadata: Metadata = {
-  title: "Himali Joshi | Best Singer & Music Artist in Vadodara | Wedding Singer",
-  description: "Book Himali Joshi, the best singer and best music artist in Vadodara, Gujarat. Trusted wedding singer, wedding musician, and affordable music singer in Vadodara for Sangeet, Garba, receptions, and live concerts near you.",
+  title: "Himali Joshi | Best Singer & Wedding Artist in Vadodara",
+  description: "Book Himali Joshi, best singer & wedding music artist in Vadodara, Gujarat for Sangeet, Garba, receptions & live events.",
   keywords: [
     "wedding singer near me",
     "wedding singer in vadodara",
@@ -27,10 +27,14 @@ export const metadata: Metadata = {
   ],
   alternates: {
     canonical: "/",
+    languages: {
+      "en-IN": "https://www.himalijoshi.com/",
+      "x-default": "https://www.himalijoshi.com/",
+    },
   },
   openGraph: {
-    title: "Himali Joshi | Best Singer & Music Artist in Vadodara | Wedding Singer",
-    description: "Book Himali Joshi, the best singer and best music artist in Vadodara. Trusted wedding musician and affordable music singer in Vadodara for weddings, Garba, and live events.",
+    title: "Himali Joshi | Best Singer & Wedding Artist in Vadodara",
+    description: "Book Himali Joshi, best singer & wedding music artist in Vadodara, Gujarat for Sangeet, Garba, receptions & live events.",
     url: "/",
   },
 };

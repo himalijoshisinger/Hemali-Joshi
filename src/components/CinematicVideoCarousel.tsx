@@ -307,7 +307,7 @@ export default function CinematicVideoCarousel() {
             <div className="absolute inset-0 z-0 opacity-30 mix-blend-overlay">
                 <Image
                     src="/assets/carousel-bg-new.jpg"
-                    alt=""
+                    alt="Himali Joshi stage performance backdrop"
                     fill
                     loading="lazy"
                     quality={70}

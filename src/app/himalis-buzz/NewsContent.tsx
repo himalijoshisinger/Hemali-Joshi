@@ -184,7 +184,7 @@ export default function NewsContent() {
                                             poster={video.poster}
                                             controls
                                             playsInline
-                                            preload="metadata"
+                                            preload="none"
                                             className="w-full h-full object-cover"
                                         />
                                     </div>

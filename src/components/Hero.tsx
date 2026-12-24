@@ -34,8 +34,8 @@ export default function Hero() {
                     <source src={videoSrc} type="video/mp4" />
                 </video>
 
-                {/* Performance optimized blur overlay instead of filtering the video directly */}
-                <div className="absolute inset-0 backdrop-blur-[3px] bg-black/10 pointer-events-none" style={{ WebkitTransform: "translateZ(0)", transform: "translateZ(0)" }} />
+                {/* Lightweight dark scrim over hero video (avoids expensive per-frame full-screen backdrop-blur) */}
+                <div className="absolute inset-0 bg-black/25 pointer-events-none" />
 
                 {/* Cinematic Vignette Overlay to frame the video artistically */}
                 <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_transparent_50%,_rgba(0,0,0,0.6)_100%)] pointer-events-none" />

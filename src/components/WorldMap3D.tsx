@@ -1,5 +1,5 @@
 "use client";
-import React, { Suspense } from "react";
+import React, { Suspense, useEffect, useRef, useState } from "react";
 import { Canvas, useFrame } from "@react-three/fiber";
 import { OrbitControls, Float, Html, PerspectiveCamera, useTexture } from "@react-three/drei";
 import * as THREE from "three";
@@ -175,14 +175,28 @@ function Marker({ position, name, flag }: { position: [number, number, number], 
 }
 
 export default function WorldMap3D() {
+    const containerRef = useRef<HTMLDivElement>(null);
+    const [isVisible, setIsVisible] = useState(false);
+
+    useEffect(() => {
+        const el = containerRef.current;
+        if (!el) return;
+        const observer = new IntersectionObserver(
+            ([entry]) => setIsVisible(entry.isIntersecting),
+            { rootMargin: "200px" }
+        );
+        observer.observe(el);
+        return () => observer.disconnect();
+    }, []);
+
     return (
-        <div className="w-full h-full relative">
-            <Canvas shadows dpr={[1, 2]}>
+        <div ref={containerRef} className="w-full h-full relative">
+            <Canvas dpr={[1, 1.5]} frameloop={isVisible ? "always" : "never"}>
                 <PerspectiveCamera makeDefault position={[0, 0, 4.5]} fov={50} />
 
                 {/* Enhanced Cinematic Lighting */}
                 <ambientLight intensity={1.5} />
-                <spotLight position={[10, 10, 10]} angle={0.25} penumbra={1} intensity={3} castShadow />
+                <spotLight position={[10, 10, 10]} angle={0.25} penumbra={1} intensity={3} />
                 <pointLight position={[-10, 5, -5]} intensity={2} color="#FFD700" />
                 <pointLight position={[0, -5, 5]} intensity={1} color="#444" />
 

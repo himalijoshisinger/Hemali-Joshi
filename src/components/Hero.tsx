@@ -13,8 +13,11 @@ export default function Hero() {
 
     useEffect(() => {
         if (getDevicePower() === "high") {
-            setVideoSrc("/assets/hj2.mp4");
-            return;
+            // Defer heavy 7.5MB video slightly on desktop so initial Speed Index & Hero paint stay < 1s.
+            const timer = window.setTimeout(() => {
+                setVideoSrc("/assets/hj2.mp4");
+            }, 1800);
+            return () => window.clearTimeout(timer);
         }
         // On mobile/low-power devices, defer video download until after LCP or first user interaction.
         const loadMobileVideo = () => setVideoSrc("/assets/hj2_low.mp4");

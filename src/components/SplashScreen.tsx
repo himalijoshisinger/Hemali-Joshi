@@ -8,7 +8,7 @@ export default function SplashScreen({ onFinish }: { onFinish: () => void }) {
 
     useEffect(() => {
         const isMobile = typeof window !== "undefined" && window.innerWidth < 768;
-        const holdMs = isMobile ? 700 : 1800;
+        const holdMs = isMobile ? 700 : 800;
         const timer = setTimeout(() => {
             setIsVisible(false);
             setTimeout(onFinish, 350); // Allow exit animation to finish

@@ -77,10 +77,10 @@ export const metadata: Metadata = {
     siteName: "Himali Joshi Official",
     images: [
       {
-        url: "/icon.png",
-        width: 800,
+        url: "/assets/splash-full.jpg",
+        width: 1200,
         height: 800,
-        alt: "Himali Joshi Official Icon Logo",
+        alt: "Himali Joshi — Best Singer & Music Artist in Vadodara",
       },
     ],
     locale: "en_IN",
@@ -90,7 +90,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Himali Joshi | Singer | Performer | Musician",
     description: "Soulful vocals and vibrant live performances by top music artist Himali Joshi.",
-    images: ["/icon.png"],
+    images: ["/assets/splash-full.jpg"],
   },
   robots: {
     index: true,

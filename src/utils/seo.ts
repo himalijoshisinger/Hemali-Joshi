@@ -32,10 +32,10 @@ export function buildPageMetadata({
       type: "website",
       images: [
         {
-          url: "/icon.png",
-          width: 800,
+          url: "/assets/splash-full.jpg",
+          width: 1200,
           height: 800,
-          alt: "Himali Joshi Official Icon Logo",
+          alt: "Himali Joshi — Best Singer & Music Artist in Vadodara",
         },
       ],
     },
@@ -43,7 +43,7 @@ export function buildPageMetadata({
       card: "summary_large_image",
       title,
       description,
-      images: ["/icon.png"],
+      images: ["/assets/splash-full.jpg"],
     },
   };
 }

@@ -36,6 +36,20 @@ export const metadata: Metadata = {
     title: "Himali Joshi | Best Singer & Wedding Artist in Vadodara",
     description: "Book Himali Joshi, best singer & wedding music artist in Vadodara, Gujarat for Sangeet, Garba, receptions & live events.",
     url: "/",
+    images: [
+      {
+        url: "/assets/splash-full.jpg",
+        width: 1200,
+        height: 800,
+        alt: "Himali Joshi — Best Singer & Music Artist in Vadodara",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Himali Joshi | Best Singer & Wedding Artist in Vadodara",
+    description: "Book Himali Joshi, best singer & wedding music artist in Vadodara, Gujarat for Sangeet, Garba, receptions & live events.",
+    images: ["/assets/splash-full.jpg"],
   },
 };
 

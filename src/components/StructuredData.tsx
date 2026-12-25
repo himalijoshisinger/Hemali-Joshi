@@ -41,7 +41,10 @@ export default function StructuredData() {
                 ],
                 "description": "Himali Joshi is a celebrated Vadodara singer, musician, and top singer artist, widely recognized as the best singer and wedding singer in Vadodara and Gujarat. Known for Bollywood playback, Sangeet nights, wedding concerts, and traditional Garba, she offers affordable singer booking packages for weddings, wedding organizers, and corporate events across India and globally.",
                 "url": SITE_URL,
-                "image": `${SITE_URL}/icon.png`,
+                "image": [
+                    `${SITE_URL}/assets/splash-full.jpg`,
+                    `${SITE_URL}/icon.png`,
+                ],
                 "telephone": "+91-6359012805",
                 "email": "inquiry.himalijoshi@gmail.com",
                 "genre": [
@@ -111,6 +114,33 @@ export default function StructuredData() {
                     { "@type": "City", "name": "Rajkot" },
                     { "@type": "State", "name": "Gujarat" },
                     { "@type": "Country", "name": "India" },
+                ],
+            },
+            {
+                "@type": "Person",
+                "@id": `${SITE_URL}/#person`,
+                "name": "Himali Joshi",
+                "alternateName": ["Hemali Joshi", "Himani Joshi", "Vadodara Singer Himali Joshi"],
+                "description": "Vadodara-based Garba, Bollywood playback, Sufi, and wedding singer known for live concerts across Gujarat, India, and the UK.",
+                "url": SITE_URL,
+                "mainEntityOfPage": `${SITE_URL}/about`,
+                "image": {
+                    "@type": "ImageObject",
+                    "url": `${SITE_URL}/assets/splash-full.jpg`,
+                    "caption": "Himali Joshi — Vadodara Singer & Live Performer",
+                },
+                "homeLocation": {
+                    "@type": "City",
+                    "name": "Vadodara",
+                    "addressRegion": "Gujarat",
+                    "addressCountry": "IN",
+                },
+                "jobTitle": ["Singer", "Garba Singer", "Playback Singer", "Wedding Singer", "Live Performer"],
+                "sameAs": [
+                    "https://www.facebook.com/himali.joshi.2025",
+                    "https://www.instagram.com/singer_himali_joshi_14",
+                    "https://www.youtube.com/channel/UCvyI4RHfXex8nchIYopXLOQ",
+                    "https://www.youtube.com/@himalijoshi9314",
                 ],
             },
             {

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import Link from "next/link";
 import Footer from "@/components/Footer";
 import FaqSection from "@/components/FaqSection";
@@ -124,6 +125,24 @@ export default function WeddingSingerVadodaraPage() {
           >
             View Wedding Gallery
           </Link>
+        </div>
+
+        <div className="flex flex-col md:flex-row items-center gap-6 rounded-2xl border border-gold/25 bg-[#0a0a0a] p-6 text-left mb-12 max-w-4xl mx-auto">
+          <div className="relative w-32 h-32 md:w-40 md:h-40 rounded-xl overflow-hidden flex-shrink-0 border border-gold/30">
+            <Image
+              src="/assets/splash-full.jpg"
+              alt="Himali Joshi - Vadodara Singer, Garba & Playback Performer"
+              fill
+              sizes="160px"
+              className="object-cover"
+            />
+          </div>
+          <div>
+            <h2 className="font-serif text-2xl text-gold mb-2">Himali Joshi — Vadodara Singer &amp; Live Performer</h2>
+            <p className="text-gray-300 text-sm leading-relaxed">
+              Based in Vadodara, Gujarat, <strong>Himali Joshi</strong> is a celebrated <strong>Garba, Bollywood playback, Sufi, and wedding singer</strong> known across Vadodara, Gujarat, and international stages (including UK Pre-Navratri tours). Her band performs live concerts, Lagan Sangeet, Bhajan Sandhya, and corporate galas.
+            </p>
+          </div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left mb-12">

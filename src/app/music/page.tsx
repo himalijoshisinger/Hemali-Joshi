@@ -4,8 +4,8 @@ import JsonLd from "@/components/JsonLd";
 import { buildBreadcrumbSchema, buildPageMetadata, SITE_URL } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-    title: "Vadodara Singer | Best Music Artist, Garba Singer & Wedding Musician",
-    description: "Listen to Vadodara singer Himali Joshi — celebrated best music artist in Vadodara, Garba singer in Vadodara, and wedding musician. Stream Bollywood, Garba, Dakla, and devotional albums across India & globally.",
+    title: "Best Music Artist | Himali Joshi — Vadodara & Playback Singer",
+    description: "Discover Himali Joshi, acclaimed best music artist in Vadodara, Garba singer, and Indian playback & wedding artist singer. Stream Bollywood, Garba, Dakla & devotional albums.",
     path: "/music",
     keywords: [
         "Vadodara singer",

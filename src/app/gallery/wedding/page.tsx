@@ -7,8 +7,8 @@ import Link from "next/link";
 import { buildBreadcrumbSchema, buildPageMetadata, SITE_URL } from "@/utils/seo";
 
 export const metadata: Metadata = buildPageMetadata({
-    title: "Best Wedding Singer & Music Artist in Vadodara | Affordable Wedding Musician",
-    description: "Book Himali Joshi (Himali Joshi's Musical Band), the best singer & best music artist in Vadodara. Affordable music singer, wedding musician & wedding artist singer for Sangeet, Garba, Lagna Geet, live orchestra & wedding concerts near you in Vadodara & Gujarat.",
+    title: "Wedding Artist Singer & Best Wedding Singer in Vadodara",
+    description: "Book Himali Joshi, a premier wedding artist singer, wedding musician & best music artist in Vadodara, Gujarat for Sangeet, Garba, Lagna Geet & live wedding concerts.",
     path: "/gallery/wedding",
     keywords: [
         "Best singer in vadodara",
@@ -72,8 +72,8 @@ export default function WeddingGalleryPage() {
             {
                 "@type": "Service",
                 "@id": `${SITE_URL}/gallery/wedding#wedding-service`,
-                name: "Wedding Singer, Wedding Musician & Best Music Artist in Vadodara",
-                serviceType: "Wedding Singer, Sangeet, Garba, Lagna Geet, Live Orchestra & Wedding Concert",
+                name: "Wedding Artist Singer, Wedding Musician & Best Music Artist in Vadodara",
+                serviceType: "Wedding Artist Singer, Wedding Singer, Sangeet, Garba, Lagna Geet, Live Orchestra & Wedding Concert",
                 provider: { "@id": `${SITE_URL}/#localbusiness` },
                 areaServed: [
                     { "@type": "City", "name": "Vadodara" },

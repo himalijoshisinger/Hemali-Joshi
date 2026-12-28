@@ -80,6 +80,11 @@ export default function NavratriGalleryPage() {
                 "@id": `${SITE_URL}/gallery/navratri#gallery`,
                 name: "Garba & Navratri Performances by Himali Joshi in Vadodara",
                 url: `${SITE_URL}/gallery/navratri`,
+                primaryImageOfPage: {
+                    "@type": "ImageObject",
+                    url: `${SITE_URL}/assets/splash-full.jpg`,
+                    caption: "Himali Joshi — Garba Singer in Vadodara",
+                },
                 about: { "@id": `${SITE_URL}/#artist` },
                 associatedMedia: navratriImages.map((img) => ({
                     "@type": "ImageObject",
@@ -108,6 +113,24 @@ export default function NavratriGalleryPage() {
                     <p className="mt-6 max-w-2xl text-sm md:text-base text-gray-300 leading-relaxed">
                         Experience authentic Gujarati folk, Dakla, Lagna Geet, and high-energy Garba with <strong className="text-white">Garba singer in Vadodara</strong> Himali Joshi — performing across Vadodara, Gujarat, and international Navratri stages.
                     </p>
+                </div>
+
+                <div className="flex flex-col md:flex-row items-center gap-6 rounded-2xl border border-gold/25 bg-[#0a0a0a] p-6 text-left mb-12 max-w-4xl mx-auto">
+                    <div className="relative w-32 h-32 md:w-40 md:h-40 rounded-xl overflow-hidden flex-shrink-0 border border-gold/30">
+                        <Image
+                            src="/assets/splash-full.jpg"
+                            alt="Himali Joshi - Garba Singer in Vadodara, Navratri & Dakla Performer"
+                            fill
+                            sizes="160px"
+                            className="object-cover"
+                        />
+                    </div>
+                    <div>
+                        <h2 className="font-serif text-2xl text-gold mb-2">Himali Joshi — Garba &amp; Navratri Singer in Vadodara</h2>
+                        <p className="text-gray-300 text-sm leading-relaxed">
+                            Known as the <strong>Dakla Fame Girl</strong> of Gujarat, <strong>Himali Joshi</strong> leads Navratri Garba Mahotsavs, Chotila Dakla nights, 3 Taali Garba, and luxury wedding Garba celebrations across Vadodara, Gujarat, and UK Pre-Navratri tours.
+                        </p>
+                    </div>
                 </div>
 
                 {/* Pure CSS Masonry Grid */}

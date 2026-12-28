@@ -50,6 +50,11 @@ export default function ConcertsGalleryPage() {
                 "@id": `${SITE_URL}/gallery/concerts#gallery`,
                 name: "Live Concerts & Corporate Event Performances by Himali Joshi",
                 url: `${SITE_URL}/gallery/concerts`,
+                primaryImageOfPage: {
+                    "@type": "ImageObject",
+                    url: `${SITE_URL}/assets/splash-full.jpg`,
+                    caption: "Himali Joshi — Corporate Event Singer & Live Concert Performer in Vadodara",
+                },
                 about: { "@id": `${SITE_URL}/#artist` },
                 associatedMedia: concertImages.map((img) => ({
                     "@type": "ImageObject",
@@ -78,6 +83,24 @@ export default function ConcertsGalleryPage() {
                     <p className="mt-6 max-w-2xl text-sm md:text-base text-gray-300 leading-relaxed">
                         Highlights from live concerts, corporate annual galas, and musical nights led by <strong className="text-white">Vadodara singer</strong> Himali Joshi and her full live orchestra across Gujarat, India, and internationally.
                     </p>
+                </div>
+
+                <div className="flex flex-col md:flex-row items-center gap-6 rounded-2xl border border-gold/25 bg-[#0a0a0a] p-6 text-left mb-12 max-w-4xl mx-auto">
+                    <div className="relative w-32 h-32 md:w-40 md:h-40 rounded-xl overflow-hidden flex-shrink-0 border border-gold/30">
+                        <Image
+                            src="/assets/splash-full.jpg"
+                            alt="Himali Joshi - Corporate Event Singer & Live Concert Performer in Vadodara"
+                            fill
+                            sizes="160px"
+                            className="object-cover"
+                        />
+                    </div>
+                    <div>
+                        <h2 className="font-serif text-2xl text-gold mb-2">Himali Joshi — Corporate Event &amp; Live Concert Singer</h2>
+                        <p className="text-gray-300 text-sm leading-relaxed">
+                            Book <strong>Himali Joshi&apos;s Musical Band</strong> as a <strong>corporate event singer in Vadodara</strong>, Ahmedabad, Surat, and across India for annual galas, dealer meets, award nights, and full-orchestra live concerts.
+                        </p>
+                    </div>
                 </div>
 
                 {/* Pure CSS Masonry Grid */}

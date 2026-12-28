@@ -86,6 +86,11 @@ export default function WeddingGalleryPage() {
                 "@id": `${SITE_URL}/gallery/wedding#gallery`,
                 name: "Wedding Singer Performances by Himali Joshi in Vadodara & Gujarat",
                 url: `${SITE_URL}/gallery/wedding`,
+                primaryImageOfPage: {
+                    "@type": "ImageObject",
+                    url: `${SITE_URL}/assets/splash-full.jpg`,
+                    caption: "Himali Joshi — Wedding Artist Singer & Wedding Musician in Vadodara",
+                },
                 description: "Photos of live wedding Sangeet, Garba, Lagna Geet, orchestra, and wedding concert performances by Himali Joshi in Vadodara and Gujarat.",
                 about: { "@id": `${SITE_URL}/#artist` },
                 associatedMedia: weddingImages.map((img) => ({
@@ -115,6 +120,24 @@ export default function WeddingGalleryPage() {
                     <p className="mt-6 max-w-2xl text-sm md:text-base text-gray-300 leading-relaxed">
                         Celebrate your Sangeet, Garba, Lagna Geet, or reception with the <strong className="text-white">best singer &amp; music artist in Vadodara</strong> — an experienced <strong className="text-white">wedding artist singer</strong>, <strong className="text-white">wedding musician</strong>, and <strong className="text-white">affordable music singer</strong> available near you across Vadodara &amp; Gujarat.
                     </p>
+                </div>
+
+                <div className="flex flex-col md:flex-row items-center gap-6 rounded-2xl border border-gold/25 bg-[#0a0a0a] p-6 text-left mb-12 max-w-4xl mx-auto">
+                    <div className="relative w-32 h-32 md:w-40 md:h-40 rounded-xl overflow-hidden flex-shrink-0 border border-gold/30">
+                        <Image
+                            src="/assets/splash-full.jpg"
+                            alt="Himali Joshi - Wedding Artist Singer & Wedding Musician in Vadodara"
+                            fill
+                            sizes="160px"
+                            className="object-cover"
+                        />
+                    </div>
+                    <div>
+                        <h2 className="font-serif text-2xl text-gold mb-2">Himali Joshi — Wedding Artist Singer &amp; Wedding Musician</h2>
+                        <p className="text-gray-300 text-sm leading-relaxed">
+                            Trusted across Vadodara, Gujarat, and destination venues for <strong>Lagan Sangeet, Haldi, Mehndi, Lagna Geet, Wedding Garba, and Receptions</strong>, <strong>Himali Joshi&apos;s Musical Band</strong> delivers soulful Bollywood, Sufi, and Gujarati folk live performances.
+                        </p>
+                    </div>
                 </div>
 
                 {/* Pure CSS Masonry Grid */}

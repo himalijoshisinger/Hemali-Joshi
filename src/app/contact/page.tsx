@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
+import Image from "next/image";
 import BookingForm from "@/components/BookingForm";
 import Footer from "@/components/Footer";
 import FaqSection from "@/components/FaqSection";
 import JsonLd from "@/components/JsonLd";
 import { Mail, Phone, MapPin } from "lucide-react";
 import ThreeDContactCard from "@/components/ThreeDContactCard";
-import { buildBreadcrumbSchema, buildPageMetadata } from "@/utils/seo";
+import { buildBreadcrumbSchema, buildPageMetadata, SITE_URL } from "@/utils/seo";
 
 const BOOKING_FAQS = [
     {
@@ -13,8 +14,8 @@ const BOOKING_FAQS = [
         answer: "Himali Joshi is widely recognized as a top singer artist and one of the best wedding singers in Vadodara and Gujarat. With 500+ global performances, she delivers high-energy live Bollywood, Sufi, and traditional Gujarati Garba sets for Sangeet nights, wedding receptions, and wedding concerts.",
     },
     {
-        question: "Can wedding organizers and event planners book Himali Joshi with affordable singer packages?",
-        answer: "Yes. Himali Joshi works closely with wedding organizers, families, and corporate planners across Vadodara, Ahmedabad, Surat, and all of Gujarat, offering transparent, affordable singer packages customized for solo acoustic sets or full live-band wedding concerts.",
+        question: "Can wedding organizers and event planners book Himali Joshi as an affordable music singer in Vadodara?",
+        answer: "Yes. Himali Joshi (Himali Joshi's Musical Band) offers transparent, affordable music singer packages in Vadodara, Ahmedabad, Surat, and across Gujarat — customized for intimate acoustic sets, Lagan Sangeet, Garba nights, or full live-band wedding concerts.",
     },
     {
         question: "How do I book Himali Joshi as a singer in Vadodara or for destination weddings?",
@@ -39,6 +40,7 @@ export const metadata: Metadata = buildPageMetadata({
         "Wedding Concert Singer",
         "Affordable Singer",
         "Affordable Singer in Vadodara",
+        "Affordable Music Singer Vadodara",
         "Top Singer Artist",
         "Musician Top Singer Artist",
         "International Booking Singer from India",
@@ -49,10 +51,24 @@ export const metadata: Metadata = buildPageMetadata({
 export default function ContactPage() {
     const breadcrumbSchema = {
         "@context": "https://schema.org",
-        ...buildBreadcrumbSchema([
-            { name: "Home", path: "/" },
-            { name: "Contact & Bookings", path: "/contact" },
-        ]),
+        "@graph": [
+            buildBreadcrumbSchema([
+                { name: "Home", path: "/" },
+                { name: "Contact & Bookings", path: "/contact" },
+            ]),
+            {
+                "@type": "ContactPage",
+                "@id": `${SITE_URL}/contact#contactpage`,
+                name: "Book Himali Joshi — Best Singer & Affordable Music Singer in Vadodara",
+                url: `${SITE_URL}/contact`,
+                primaryImageOfPage: {
+                    "@type": "ImageObject",
+                    url: `${SITE_URL}/assets/splash-full.jpg`,
+                    caption: "Himali Joshi — Best Singer & Affordable Music Singer in Vadodara",
+                },
+                about: { "@id": `${SITE_URL}/#localbusiness` },
+            },
+        ],
     };
 
     return (
@@ -67,6 +83,23 @@ export default function ContactPage() {
                 <div className="container mx-auto">
                     <div className="inline-block p-1 px-3 rounded-full border border-gold/30 bg-gold/10 text-gold text-[10px] md:text-xs uppercase tracking-[0.2em] mb-6 backdrop-blur-md">
                         Inquiries
+                    </div>
+                    <div className="flex flex-col md:flex-row items-center gap-6 rounded-2xl border border-gold/25 bg-[#0a0a0a]/90 p-6 text-left mb-8 max-w-3xl mx-auto">
+                        <div className="relative w-28 h-28 md:w-32 md:h-32 rounded-xl overflow-hidden flex-shrink-0 border border-gold/30">
+                            <Image
+                                src="/assets/splash-full.jpg"
+                                alt="Himali Joshi - Best Singer & Affordable Music Singer in Vadodara"
+                                fill
+                                sizes="128px"
+                                className="object-cover"
+                            />
+                        </div>
+                        <div>
+                            <h2 className="font-serif text-xl md:text-2xl text-gold mb-2">Himali Joshi — Best Singer &amp; Affordable Music Singer in Vadodara</h2>
+                            <p className="text-gray-300 text-sm leading-relaxed">
+                                Book <strong>Himali Joshi&apos;s Musical Band</strong> directly in Vadodara, Gujarat for <strong>Weddings, Lagan Sangeet, Garba Nights, Corporate Events, and Live Concerts</strong> with transparent, affordable packages.
+                            </p>
+                        </div>
                     </div>
                     <h1 className="font-serif text-5xl md:text-7xl mb-6 bg-clip-text text-transparent bg-gradient-to-b from-white via-white to-gray-500">
                         Get in <span className="text-gold italic">Touch</span>

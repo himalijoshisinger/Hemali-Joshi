@@ -1,9 +1,25 @@
 import type { Metadata } from "next";
 import Footer from "@/components/Footer";
+import FaqSection from "@/components/FaqSection";
 import JsonLd from "@/components/JsonLd";
 import Image from "next/image";
 import Link from "next/link";
 import { buildBreadcrumbSchema, buildPageMetadata, SITE_URL } from "@/utils/seo";
+
+const CONCERTS_FAQS = [
+    {
+        question: "Who is a top corporate event singer and live concert performer in Vadodara?",
+        answer: "Himali Joshi (Himali Joshi's Musical Band, Waghodia, Vadodara) is a leading corporate event singer and live concert performer in Vadodara & Gujarat, headlining annual corporate galas, dealer meets, product launches, and award nights with Bollywood, Sufi, and Garba sets.",
+    },
+    {
+        question: "Can we book a live band and orchestra for corporate events or weddings in Vadodara?",
+        answer: "Yes. Himali Joshi's Musical Band provides complete live band, orchestra, and sound setup coordination for corporate events, luxury weddings, Sangeet nights, and cultural festivals across Vadodara, Ahmedabad, Surat, Mumbai, and internationally.",
+    },
+    {
+        question: "How do corporate event planners book Himali Joshi in Vadodara?",
+        answer: "Call +91 6359012805 (Mon–Sat, 10am–7pm), email inquiry.himalijoshi@gmail.com, or submit your event date and venue on the Contact page for a tailored corporate event quote.",
+    },
+];
 
 export const metadata: Metadata = buildPageMetadata({
     title: "Live Concerts & Corporate Event Singer in Vadodara | Himali Joshi",
@@ -143,6 +159,13 @@ export default function ConcertsGalleryPage() {
                     </div>
                 </section>
             </div>
+
+            <FaqSection
+                id="concerts-faq-schema"
+                headingPrefix="Corporate Event & Concert"
+                headingAccent="FAQs"
+                items={CONCERTS_FAQS}
+            />
 
             <Footer />
         </main>

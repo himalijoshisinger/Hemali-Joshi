@@ -150,13 +150,27 @@ export default function NavratriGalleryPage() {
                     ))}
                 </div>
 
-                <section className="max-w-4xl mx-auto mb-16 rounded-3xl border border-white/10 bg-[#0a0a0a] p-8 md:p-12 text-center space-y-6">
+                <section className="max-w-5xl mx-auto mb-16 rounded-3xl border border-white/10 bg-[#0a0a0a] p-8 md:p-12 text-center space-y-6">
                     <h2 className="font-serif text-2xl md:text-4xl text-white">
-                        Book a <span className="text-gold italic">Navratri, Garba &amp; Lagna Geet</span> Singer in Vadodara
+                        Book a <span className="text-gold italic">Garba, Navratri &amp; Lagna Geet</span> Singer in Vadodara
                     </h2>
-                    <p className="text-gray-300 text-sm md:text-base leading-relaxed">
-                        Renowned as the <strong>&ldquo;Dakla Fame Girl&rdquo;</strong>, <strong>Navratri singer in Vadodara</strong> and <strong>Gujarati singer</strong> Himali Joshi brings electrifying traditional Garba, <strong>Lagna Geet</strong>, Mataji&apos;s devotional songs, and wedding Garba energy with a full live orchestra and musical group for Navratri grounds, corporate celebrations, and family weddings.
+                    <p className="text-gray-300 text-sm md:text-base leading-relaxed max-w-3xl mx-auto">
+                        Renowned as the <strong>&ldquo;Dakla Fame Girl&rdquo;</strong>, <strong>Garba singer in Vadodara</strong> and <strong>Gujarati singer</strong> Himali Joshi brings electrifying traditional Garba, <strong>Lagna Geet</strong>, Mataji&apos;s devotional songs, and wedding Garba energy with a full live orchestra and musical group for Navratri grounds, corporate celebrations, and family weddings.
                     </p>
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-4 text-left pt-2">
+                        <div className="rounded-2xl border border-white/10 bg-black/50 p-5">
+                            <h3 className="font-serif text-lg text-gold mb-2">Navratri Grounds &amp; UK Tours</h3>
+                            <p className="text-xs md:text-sm text-gray-300">Nonstop 3 Taali Garba, Dandiya Raas, and cultural Navratri Mahotsavs across Vadodara, Gujarat &amp; London.</p>
+                        </div>
+                        <div className="rounded-2xl border border-white/10 bg-black/50 p-5">
+                            <h3 className="font-serif text-lg text-gold mb-2">Chotila Dakla &amp; Mataji Garba</h3>
+                            <p className="text-xs md:text-sm text-gray-300">Authentic Chotila Dakla, He Maa No Garbo, and soulful Gujarati folk sets with live percussion.</p>
+                        </div>
+                        <div className="rounded-2xl border border-white/10 bg-black/50 p-5">
+                            <h3 className="font-serif text-lg text-gold mb-2">Wedding Garba &amp; Sangeet</h3>
+                            <p className="text-xs md:text-sm text-gray-300">Custom family wedding Garba nights coordinated with our <Link href="/wedding-singer-vadodara" className="text-gold underline">Vadodara wedding singer</Link> &amp; <Link href="/gallery/wedding" className="text-gold underline">wedding musician</Link> band.</p>
+                        </div>
+                    </div>
                     <div>
                         <Link
                             href="/contact#contact"

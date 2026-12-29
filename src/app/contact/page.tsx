@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Image from "next/image";
+import Link from "next/link";
 import BookingForm from "@/components/BookingForm";
 import Footer from "@/components/Footer";
 import FaqSection from "@/components/FaqSection";
@@ -131,6 +132,35 @@ export default function ContactPage() {
                         subInfo="Available Globally"
                         icon={<MapPin className="text-gold w-8 h-8" />}
                     />
+                </div>
+            </section>
+
+            {/* Affordable Packages & Services Summary */}
+            <section className="container mx-auto px-6 mb-16 max-w-6xl relative z-10">
+                <div className="rounded-3xl border border-white/10 bg-[#0a0a0a] p-8 md:p-10">
+                    <h2 className="font-serif text-2xl md:text-3xl text-center text-white mb-6">
+                        Affordable <span className="text-gold italic">Music Singer &amp; Live Band</span> Packages in Vadodara
+                    </h2>
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-6 text-left">
+                        <div className="rounded-2xl border border-white/10 bg-black/50 p-5">
+                            <h3 className="font-serif text-lg text-gold mb-2">Weddings &amp; Lagan Sangeet</h3>
+                            <p className="text-xs md:text-sm text-gray-300 leading-relaxed">
+                                Book a <Link href="/wedding-singer-vadodara" className="text-gold underline">wedding singer in Vadodara</Link> &amp; <Link href="/gallery/wedding" className="text-gold underline">wedding artist singer</Link> for Haldi, Mehndi, Lagna Geet, and Reception concerts.
+                            </p>
+                        </div>
+                        <div className="rounded-2xl border border-white/10 bg-black/50 p-5">
+                            <h3 className="font-serif text-lg text-gold mb-2">Garba &amp; Navratri Nights</h3>
+                            <p className="text-xs md:text-sm text-gray-300 leading-relaxed">
+                                High-energy <Link href="/gallery/navratri" className="text-gold underline">Garba singer in Vadodara</Link> sets with Chotila Dakla, 3 Taali Garba, and traditional folk orchestra.
+                            </p>
+                        </div>
+                        <div className="rounded-2xl border border-white/10 bg-black/50 p-5">
+                            <h3 className="font-serif text-lg text-gold mb-2">Corporate &amp; Live Galas</h3>
+                            <p className="text-xs md:text-sm text-gray-300 leading-relaxed">
+                                Trusted <Link href="/gallery/concerts" className="text-gold underline">corporate event singer in Vadodara</Link> for annual galas, dealer meets, and Bollywood/Sufi live concerts.
+                            </p>
+                        </div>
+                    </div>
                 </div>
             </section>
 

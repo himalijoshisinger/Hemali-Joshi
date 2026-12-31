@@ -33,6 +33,39 @@ export default function EventsPage() {
                 { name: "Corporate Events & Wedding Concerts", path: "/events" },
             ]),
             {
+                "@type": "WebPage",
+                "@id": `${SITE_URL}/events#webpage`,
+                url: `${SITE_URL}/events`,
+                name: "Corporate Event Singer & Wedding Artist Singer in Vadodara | Himali Joshi",
+                primaryImageOfPage: {
+                    "@type": "ImageObject",
+                    url: `${SITE_URL}/assets/splash-full.jpg`,
+                    caption: "Himali Joshi — Corporate Event Singer & Live Performer in Vadodara",
+                },
+                about: { "@id": `${SITE_URL}/#artist` },
+            },
+            {
+                "@type": "FAQPage",
+                mainEntity: [
+                    {
+                        "@type": "Question",
+                        name: "Who is a top corporate event singer in Vadodara and Gujarat?",
+                        acceptedAnswer: {
+                            "@type": "Answer",
+                            text: "Himali Joshi (Himali Joshi's Musical Band, Vadodara) is a leading corporate event singer and live concert performer in Vadodara & Gujarat for annual galas, dealer meets, product launches, and award nights.",
+                        },
+                    },
+                    {
+                        "@type": "Question",
+                        name: "Can we book Himali Joshi as a wedding artist singer and live band for corporate & wedding events?",
+                        acceptedAnswer: {
+                            "@type": "Answer",
+                            text: "Yes. Himali Joshi performs live Bollywood, Sufi, Garba, and Lagan Sangeet sets with full orchestra and sound setup coordination across Vadodara, Ahmedabad, Surat, Mumbai, and internationally.",
+                        },
+                    },
+                ],
+            },
+            {
                 "@type": "Service",
                 "@id": `${SITE_URL}/events#corporate-event-service`,
                 name: "Corporate Event Singer & Wedding Artist Singer in Vadodara & Gujarat",
